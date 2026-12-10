@@ -1,16 +1,4 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?encryption=none&security=tls&sni=30b206c7.ferrin.uk&fp=chrome&type=xhttp&path=/&mode=auto#[148][EE][1416][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?encryption=none&fp=firefox&mode=auto&security=tls&sni=30b206c7.ferrin.uk&type=xhttp#[147][EE][685][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?encryption=none&fp=chrome&mode=auto&security=tls&sni=30b206c7.ferrin.uk&type=xhttp#[146][EE][406][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?encryption=none&security=tls&sni=30b206c7.ferrin.uk&fp=firefox&type=xhttp&path=%2F&mode=auto#[150][EE][400][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?mode=auto&path=/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=30b206c7.ferrin.uk#[151][EE][396][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?mode=auto&security=tls&encryption=none&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=30b206c7.ferrin.uk#[152][EE][398][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
-
-vless://30b206c7-d2b5-4ba7-acf6-5e09b67fc602@107.150.93.52:443?encryption=none&security=tls&sni=30b206c7.ferrin.uk&fp=chrome&type=xhttp&path=/&mode=auto#[149][EE][398][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-04][2026-12-04 11:52]
+vless://ba93203b-4f07-4bd1-a170-6f19d93665bf@212.2.36.103:443?security=reality&encryption=none&pbk=bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=aa4de5t.se-p1.hopnode.icu&sid=227f99523234d6c5#[813][EE][4210][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
 

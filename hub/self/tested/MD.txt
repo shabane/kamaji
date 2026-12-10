@@ -1,18 +1,8 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[151][MD][2177][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#[528][MD][559][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
 
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[153][MD][1203][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=feeds-k8uw.sagereef.org&fp=chrome#[527][MD][562][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
 
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[148][MD][957][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
-
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.bt.com&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&sid=ae8011590fe847fa#[146][MD][1068][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
-
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[147][MD][1404][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
-
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[150][MD][944][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
-
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[152][MD][1937][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
-
-vless://240cb330-efc6-4d06-b5de-eb5fa8c7cc47@143.246.219.3:8444?security=reality&encryption=none&pbk=kIT3aVeRCeqX48gmfHV8t-VTT8KE_O8g0-nZm_RH4EY&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.bt.com&sid=ae8011590fe847fa#[149][MD][881][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-01][2026-12-01 12:43]
+vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#[529][MD][558][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
 
