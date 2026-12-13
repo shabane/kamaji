@@ -1,6 +1,4 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?type=grpc&security=reality&fp=chrome&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&sni=91-108-189-10.sslip.io&mode=gun&serviceName=grpc#[204][LV][489][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
-
-vless://400a9bd2-6399-46c6-9f53-8cb8ffb2ba81@91.108.189.10:443?type=grpc&headerType=none&security=reality&encryption=none&sni=91-108-189-10.sslip.io&fp=chrome&pbk=Der0ecA0XVxBF6ZDWRaH2piMh2cuCsDN1zqzr5HDB1M&sid=cf24c8ef2fb0a005&serviceName=grpc&mode=gun#[203][LV][491][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
+vless://cebc5f19-18d9-48e6-9029-fb4b04caf393@45.38.143.210:30584?security=reality&encryption=none&pbk=2hV4TY2ygvQ7ISa5o4u_FUKXzlIhLgbsScE8M1h0m3Y&headerType=none&type=tcp&sni=m.vk.com&sid=67ece882d65d0f1a#[860][LV][3263][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-13][2026-12-13 10:34]
 
