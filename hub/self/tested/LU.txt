@@ -1,16 +1,4 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@subgift.gcorecdn.com:443?path=/t.me-SubGift&security=tls&encryption=none&insecure=0&type=ws&allowInsecure=0&sni=subgift.gcorecdn.com#[540][LU][740][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
-
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@subgift.gcorecdn.com:443?encryption=none&security=tls&sni=subgift.gcorecdn.com&alpn=http/1.1&type=ws&host=subgift.gcorecdn.com&path=/t.me-SubGift#[538][LU][626][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
-
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@92.223.84.254:443?encryption=none&fp=chrome&host=subgift.gcorecdn.com&path=/t.me-SubGift&security=tls&sni=subgift.gcorecdn.com&type=ws#[534][LU][743][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
-
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@subgift.gcorecdn.com:443?encryption=none&security=tls&sni=subgift.gcorecdn.com&alpn=http/1.1&type=ws&host=subgift.gcorecdn.com&path=/t.me-SubGift#[539][LU][594][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
-
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@92.223.84.254:443?encryption=none&fp=chrome&host=subgift.gcorecdn.com&path=/t.me-SubGift&security=tls&sni=subgift.gcorecdn.com&type=ws#[537][LU][677][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
-
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@92.223.84.254:443?encryption=none&fp=chrome&host=subgift.gcorecdn.com&path=/t.me-SubGift&security=tls&sni=subgift.gcorecdn.com&type=ws#[535][LU][606][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
-
-vless://740b2630-b42d-425c-bacd-37e7e30d78f1@92.223.84.254:443?encryption=none&fp=chrome&host=subgift.gcorecdn.com&path=/t.me-SubGift&security=tls&sni=subgift.gcorecdn.com&type=ws#[536][LU][642][VLESS][GH Action][ext_raw.githubusercontent.com][2026-11-19][2026-11-19 04:49]
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@158.173.198.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#[437][LU][447][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 

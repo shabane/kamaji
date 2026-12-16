@@ -1,6 +1,24 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://8e85752d-c04f-427d-9d70-b10d144c8492@144.31.129.99:4243?security=reality&type=grpc&mode=gun&serviceName=ns&sni=fi.convert-cloud.guru&fp=firefox&pbk=vCHucdoD_m-TKVHS7si1akKgP6r4dvTLUX8y1TTZQG4#[12732][TJ][0][VLESS][None][ext_raw.githubusercontent.com][2026-10-07][2026-10-07 03:02]
+ss://5c040f1d-45db-43bd-8d46-e4950e433735@186.241.190.8:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#[4158][TJ][0][SS][None][oneclickvpnkeys][2026-12-16][2026-12-16 10:27]
 
-vless://a3e2af75-4827-472a-bb3e-676a847096ed@144.31.131.96:26819?type=grpc&security=reality&fp=firefox&pbk=G5ssqwHdO3WY07IIqqJ3eszJbUm2NfshymcbQU5CEw4&sid=1a6b1f9d0e&sni=www.nvidia.com&serviceName=api/v1/sync/#[15686][TJ][0][VLESS][None][ext_raw.githubusercontent.com][2026-10-07][2026-10-07 03:02]
+ss://5c040f1d-45db-43bd-8d46-e4950e433735@186.241.190.6:11371?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#[4156][TJ][0][SS][None][oneclickvpnkeys][2026-12-16][2026-12-16 10:27]
+
+ss://5c040f1d-45db-43bd-8d46-e4950e433735@186.241.190.8:1270?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#[4159][TJ][0][SS][None][oneclickvpnkeys][2026-12-16][2026-12-16 10:28]
+
+ss://5c040f1d-45db-43bd-8d46-e4950e433735@186.241.190.6:11371?encryption=auto&amp;security=tls&amp;sni=xmfhlpy.com&amp;type=tcp#[4157][TJ][0][SS][None][oneclickvpnkeys][2026-12-16][2026-12-16 10:28]
+
+vmess://eyJhZGQiOiAiMTg2LjI0MS4xOTAuOCIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiWzMxMzNdW1RKXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
+
+vmess://eyJhZGQiOiAiMTg2LjI0MS4xOTAuOCIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiWzMxMzFdW1RKXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
+
+vmess://eyJhZGQiOiAiMTg2LjI0MS4xOTAuOCIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiWzMxMzRdW1RKXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
+
+vmess://eyJhZGQiOiAiMTg2LjI0MS4xOTAuOCIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiWzMxMzJdW1RKXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
+
+vmess://eyJhZGQiOiAiMTg2LjI0MS4xOTAuOCIsICJhaWQiOiAiMCIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAibmV0IjogInRjcCIsICJwb3J0IjogIjEyNzAiLCAicHMiOiAiWzMxMzBdW1RKXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogInhtZmhscHkuY29tIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICIiLCAidiI6ICIyIn0=
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIxMjVdW1RKXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAiYWRkIjogIjE4Ni4yNDEuMTkwLjYiLCAicG9ydCI6ICIxMTM3MSIsICJ0eXBlIjogIm5vbmUiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIvIiwgImhvc3QiOiAiIiwgInRscyI6ICJ0bHMifQ==
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@leviko-tj8457.shopingggg.ir:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[7036][TJ][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 

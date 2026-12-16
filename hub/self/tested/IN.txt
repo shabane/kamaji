@@ -1,6 +1,8 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-ss://YWVzLTI1Ni1nY206UmV4bkJnVTdFVjVBRHhH@172.105.39.124:7002#[1827][IN][4321][SS][GH Action][ext_raw.githubusercontent.com][2026-12-13][2026-12-13 10:34]
+vless://5417d0d9-ba23-42a1-9425-bba5567a85e3@194.61.31.126:2053?fp=chrome&pbk=5_-ncZs7cENEH51O_uM5YeF3psaKwQLoFNXjj5HztGI&security=reality&sid=83877c9bc8b1934e&sni=www.apple.com&type=tcp#[392][IN][831][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 
-vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#[462][IN][786][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-13][2026-12-13 10:34]
+vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&security=reality&sid=6bdc8320&sni=www.cloudflare.com&type=tcp#[479][IN][992][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
+
+vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#[475][IN][782][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 

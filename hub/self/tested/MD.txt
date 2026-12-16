@@ -1,8 +1,14 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#[528][MD][559][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.196.73:19999#[2210][MD][303][SS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443/?type=grpc&encryption=none&flow=&serviceName=mobile.api.Event&security=tls&sni=feeds-k8uw.sagereef.org&fp=chrome#[527][MD][562][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.196.73:19999#[2209][MD][311][SS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
 
-vless://6bdb99f8-ff57-48de-bc83-f81339e95337@89.35.14.41:443?encryption=none&fp=chrome&security=tls&serviceName=mobile.api.Event&sni=feeds-k8uw.sagereef.org&type=grpc#[529][MD][558][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-10][2026-12-10 11:51]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.196.73:19999#[2211][MD][299][SS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#[2020][MD][299][SS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
+
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.196.73:19999#[2021][MD][303][SS][GH Action][ext_raw.githubusercontent.com][2026-12-16][2026-12-16 10:28]
+
+vmess://eyJhZGQiOiAiMTU4LjE3My4xOTYuNzIiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsICJuZXQiOiAidGNwIiwgInBhdGgiOiAiIiwgInBvcnQiOiAiMTI3MCIsICJwcyI6ICJbNzNdW01EXVs0OTBdW1ZNRVNTXVtHSCBBY3Rpb25dW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInNuaSI6ICJ4bWZobHB5LmNvbSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIifQ==
 
