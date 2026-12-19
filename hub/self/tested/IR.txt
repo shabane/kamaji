@@ -1,4 +1,8 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMTRjOTgzNTMyN2E1N2U3ZWYyOGRhMTBhMjBlNWRlZQ@77.104.95.189:25706#[33][IR][891][SS][GH Action][lrnbymaa][2026-12-11][2026-12-16 10:28]
+vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:16722?security=none&encryption=none&headerType=none&type=tcp#[169][IR][257][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-19][2026-12-19 02:54]
+
+vless://9955847f-fa71-4179-8123-1a30c275f51a@api2.safebridge.ir:8443/?type=ws&encryption=none&flow=&security=tls&sni=uk.safebridge.ir#[1024][IR][1765][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-19][2026-12-19 02:54]
+
+vless://32e8f5c2-f0b9-49ea-ad4c-b6a6f5598587@rr.ourtune.loc.cc:32697?security=none&encryption=none&headerType=none&type=tcp#[170][IR][277][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-19][2026-12-19 02:54]
 
