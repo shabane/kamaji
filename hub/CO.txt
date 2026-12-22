@@ -1,8 +1,16 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@190.120.231.45:989#[9054][CO][0][SS][None][ext_raw.githubusercontent.com][2026-12-19][2026-12-19 02:54]
+ss://YWVzLTI1Ni1jZmI6ZjhmN2FDemNQS2JzRjhwMw==@190.120.231.45:989#[10941][CO][0][SS][None][ext_raw.githubusercontent.com][2026-12-22][2026-12-22 04:40]
 
-ss://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.147:62145?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[4514][CO][0][SS][None][EliV2ray][2026-08-29][2026-12-19 02:54]
+ss://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.147:62145?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[5655][CO][0][SS][None][EliV2ray][2026-08-29][2026-12-22 04:39]
 
-vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.147:62145?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[7617][CO][0][VLESS][None][EliV2ray][2026-08-29][2026-12-19 02:54]
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIzMDZdW0NPXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAiYWRkIjogIjc4LjEwNS4xMTQuOCIsICJwb3J0IjogIjEyNzAiLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6ICIiLCAidGxzIjogInRscyIsICJzbmkiOiAieG1maGxweS5jb20ifQ==
+
+vmess://eyJhZGQiOiAiMTcyLjY0LjIwNy4yMzIiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjQxN2QyN2ZiLWNiOTMtM2JkOC05YmY3LTcxY2Q5MTMxOTgyMSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvaGdjZWZvbW4iLCAicG9ydCI6IDIwOTUsICJwcyI6ICJbMTQyOV1bQ09dWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIzMDBdW0NPXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAiYWRkIjogIjc4LjEwNS4xMTQuMTUiLCAicG9ydCI6ICIxMTM3MSIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJ0bHMiOiAidGxzIiwgInNuaSI6ICJ4bWZobHB5LmNvbSJ9
+
+vless://8fb65472-5957-4f64-ba2d-b5812b2f155a@157.137.235.147:62145?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[8767][CO][0][VLESS][None][EliV2ray][2026-08-29][2026-12-22 04:39]
+
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@78.105.114.7:52014?security=reality&type=tcp&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=d4b7e8c1a9f2b3e5&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s#[6459][CO][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-22][2026-12-22 04:40]
 
