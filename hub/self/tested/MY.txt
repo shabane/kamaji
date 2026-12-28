@@ -1,10 +1,14 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.3.33:19999#[2299][MY][1194][SS][GH Action][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIxXVtNWV1bNDc0XVtWTUVTU11bR0ggQWN0aW9uXVt2MnJheW5ndnBuXVsyMDI2LTEyLTI3XVsyMDI2LTEyLTI4IDAzOjQyXSIsICJhZGQiOiAiNDcuMjUwLjEzNS4yNDQiLCAicG9ydCI6ICIxMDAwMCIsICJpZCI6ICJhZWRjNjZiOC05OWQ3LTRhMjEtODMxMC02MTg3MGU3Zjg3MGQiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImluc2VjdXJlIjogIiIsICJwY3MiOiAiIiwgInZjbiI6ICIiLCAiZWNoIjogIiIsICJwcXYiOiAiIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@152.233.3.33:19999#[2888][MY][401][SS][GH Action][VmessProtocol][2026-12-18][2026-12-25 03:41]
+vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?allowInsecure=1&flow=xtls-rprx-vision&fp=chrome&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&security=reality&sid=5bd51b0f5942e2ed&sni=www.ubuntu.com&type=tcp#[754][MY][1825][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@152.233.3.33:19999#[2298][MY][397][SS][GH Action][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?security=reality&encryption=none&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=5bd51b0f5942e2ed#[758][MY][3320][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiWzQzXVtNWV1bMzYwXVtWTUVTU11bR0ggQWN0aW9uXVt2MnJheW5ndnBuXVsyMDI2LTEyLTE5XVsyMDI2LTEyLTI1IDAzOjQxXSIsICJhZGQiOiAiNDcuMjUwLjEzNS4yNDQiLCAicG9ydCI6ICIxMDAwMCIsICJpZCI6ICJhZWRjNjZiOC05OWQ3LTRhMjEtODMxMC02MTg3MGU3Zjg3MGQiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIiIsICJob3N0IjogIiIsICJwYXRoIjogIiIsICJ0bHMiOiAiIiwgInNuaSI6ICIiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImluc2VjdXJlIjogIiIsICJwY3MiOiAiIiwgInZjbiI6ICIiLCAiZWNoIjogIiIsICJwcXYiOiAiIn0=
+vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?security=reality&encryption=none&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=5bd51b0f5942e2ed#[757][MY][965][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
+
+vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?security=reality&encryption=none&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=5bd51b0f5942e2ed#[755][MY][795][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
+
+vless://ed7aa612-07d5-42e6-b578-c229aac1585c@209.92.170.222:443?security=reality&encryption=none&pbk=IgIq-0KkR6frFUiwmOdNtRO0lj-BcOmhk_TN2Cj9qVw&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=5bd51b0f5942e2ed#[756][MY][818][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 

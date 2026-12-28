@@ -1,750 +1,414 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-ss://efd11a89-7506-44ce-95b6-6654859f155b@172.237.88.103:443?security=reality&amp;encryption=none&amp;pbk=EeLAX-BAjzSdRes-zpUFzVOYsBedmP8lUOHhXXJFXyI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=zoom.us&amp;sid=5a42dbd7e26a0415#[14993][SG][0][SS][None][Outline_Vpn][2026-11-01][2026-12-25 03:41]
+ss://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJNVE1WUE4tMzAxNyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==<br/>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#[13801][SG][0][SS][None][proxy_mtm][2026-12-16][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.250.54.18:443#[9225][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[3172][SG][0][SS][None][rxv2ray][2026-12-05][2026-12-28 03:42]
 
-ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[15662][SG][0][SS][None][v2ray1_ng][2026-12-20][2026-12-25 03:41]
+ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206Q2x6Skx2UnpJeGl2Q1hiZjVYNWpuU1UwcExnNWZmQ0VVTDJBWm9lTGc5ND0@43.160.213.146:8388#[5693][SG][0][SS][None][flyv2ray][2026-11-23][2026-12-28 03:42]
 
-ss://Telegram-Parsashonam-11@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;encryption=none&amp;extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;insecure=0&amp;host=p4r34m.hendevaneh.sbs&amp;type=xhttp&amp;allowInsecure=0&amp;sni=p4r34m.hendevaneh.sbs#[5889][SG][0][SS][None][Parsashonam][2026-06-04][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9875][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#[5980][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[9356][SG][0][SS][None][None][Unknown][Unknown]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.209:19999#[10354][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#[9940][SG][0][SS][None][Outline_ir][2026-12-20][2026-12-28 03:42]
 
-ss://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&amp;encryption=none&amp;pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=e148f71a25c7f167#[1038][SG][0][SS][None][marambashi][2026-12-11][2026-12-25 03:41]
+ss://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[3785][SG][0][SS][None][Outline_Vpn][2026-12-23][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:805#[6401][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiLinIVAdm1lc3Nwcm90b2NvbCIsInNjeSI6ImF1dG8iLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==<br/><br/>vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&amp;encryption=none&amp;pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=f85930b7b7fd1b57#[13822][SG][0][SS][None][VmessProtocol][2026-12-16][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#[10286][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[13189][SG][0][SS][None][v2ray1_ng][2026-12-17][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10922][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[1086][SG][0][SS][None][Outline_Vpn][2026-11-21][2026-12-28 03:42]
 
-ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[15665][SG][0][SS][None][ConfigsHUB][2026-12-25][2026-12-25 03:41]
+ss://71ad99e4-04a6-40fa-a935-bf64a0911da7@assets.media.static.cloud.cdn.sync.node.sg1.singapore.region01.network.resources.files.content.server.accesspoint.main.moaidownloader.info:5070?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=refersion.com&amp;fp=chrome&amp;pbk=xY35YNLF8ZcwuN-lL4Sku3yDB0M-vu1QX6i20MsrTmI&amp;spx=%2F&amp;allowInsecure=1&amp;type=tcp&amp;headerType=none#[3988][SG][0][SS][None][v2rayngvp][2025-07-08][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6S0JHalpZY3k0U3lSU2htQQ==@103.172.116.79:9044#[9145][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.2.160:443#[8940][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[10931][SG][0][SS][None][v2rayNG_Matsuri][2026-12-07][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[9880][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.163.54:443#[9216][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[13191][SG][0][SS][None][marambashi][2026-12-18][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[10918][SG][0][SS][None][Outline_Vpn][2026-11-19][2026-12-25 03:41]
+ss://%40awlix_ir@213.163.207.91:443?type=tcp&amp;encryption=none&amp;path=%2F&amp;headerType=http&amp;security=none#[1][SG][0][SS][None][Awlix_ir][2026-09-09][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10921][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.251.168.143:443#[8977][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6VVdaUWVMUldua3Fna3NlcQ==@103.172.116.5:9032#[9192][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#[9359][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#[10287][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[9870][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.49.89:443#[9222][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://Telegram-Parsashonam@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=Parsashonam.atlasq.ir&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=Parsashonam.atlasq.ir#[5873][SG][0][SS][None][Parsashonam][2026-05-26][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.138:800#[6407][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.173.2:443#[8945][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6SFNadXlKUWNXZThkeE5kRg==@103.172.116.6:9043#[9152][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpURkVsRzJGVnF5cUc@176.97.64.144:8388#[6490][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://eyJhZGQiOiIxODguMTE0Ljk2LjEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiQFZwbl9UZWhyYW4g8J+SoCDaqdin2YbYp9mEINiq2YTar9ix2KfZhSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==<br/>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[15344][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-25 03:41]
+ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[13192][SG][0][SS][None][marambashi][2026-12-17][2026-12-28 03:42]
 
-ss://MjAyMi1ibGFrZTMtYWVzLTI1Ni1nY206Q2x6Skx2UnpJeGl2Q1hiZjVYNWpuU1UwcExnNWZmQ0VVTDJBWm9lTGc5ND0@43.160.213.146:8388#[5757][SG][0][SS][None][flyv2ray][2026-11-23][2026-12-25 03:41]
+ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[14165][SG][0][SS][None][flyv2ray][2026-12-20][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.173.2:443#[9217][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[4272][SG][0][SS][None][hopev2ray][2026-09-24][2026-12-28 03:42]
 
-ss://Telegram-Parsashonam@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=Parsashonam.atlasq.ir&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=Parsashonam.atlasq.ir#[5922][SG][0][SS][None][Parsashonam][2026-05-26][2026-12-25 03:41]
+ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[14163][SG][0][SS][None][free1_vpn][2026-12-20][2026-12-28 03:42]
 
-ss://eyJhZGQiOiJtaW5kLWFjaGlldmUtcG9zc2Vzc2lvbi1yZXNvdXJjZS50cnljbG91ZGZsYXJlLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoibWluZC1hY2hpZXZlLXBvc3Nlc3Npb24tcmVzb3VyY2UudHJ5Y2xvdWRmbGFyZS5jb20iLCJpZCI6IjJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYSIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii8yYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEtdm0iLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJAUnh2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJtaW5kLWFjaGlldmUtcG9zc2Vzc2lvbi1yZXNvdXJjZS50cnljbG91ZGZsYXJlLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/><br/>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.88.106.73:19999#[15539][SG][0][SS][None][rxv2ray][2026-12-05][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.214.212.124:443#[8943][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.44.183:443#[9213][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzI0MQ%3D%3D@sgmob222.asuscomm.com:8899#[5985][SG][0][SS][None][free4allVPN][2025-10-21][2026-12-28 03:42]
 
-ss://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7hAUnh2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=<br/><br/>vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[15457][SG][0][SS][None][rxv2ray][2026-12-21][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9877][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#[10934][SG][0][SS][None][Outline_Vpn][2026-11-21][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#[9400][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10926][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[14164][SG][0][SS][None][v2ray1_ng][2026-12-20][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.250.46.178:443#[9224][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.49.89:443#[8950][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:807#[6403][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#[9361][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[14665][SG][0][SS][None][free1_vpn][2026-12-17][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.250.46.178:443#[8952][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:803#[6400][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9879][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206ekROVmVkUkZQUWV4Rzl2@139.99.68.21:6379#[12400][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://991519c1-3680-49b7-bb9f-9029a7a39067@c2.s-sub.org:8443?path=%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=backup.f-sub.cfd&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=backup.f-sub.cfd#[4938][SG][0][SS][None][FalconPolV2rayNG][2026-02-15][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.174.243:443#[9218][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#[5925][SG][0][SS][None][proxy_mtm][2026-12-16][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#[10933][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://efd11a89-7506-44ce-95b6-6654859f155b@172.237.88.103:443?security=reality&amp;encryption=none&amp;pbk=EeLAX-BAjzSdRes-zpUFzVOYsBedmP8lUOHhXXJFXyI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=zoom.us&amp;sid=5a42dbd7e26a0415#[13497][SG][0][SS][None][Outline_Vpn][2026-11-01][2026-12-28 03:42]
 
-ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[15664][SG][0][SS][None][proxy_mtm][2026-12-20][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[9357][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://991519c1-3680-49b7-bb9f-9029a7a39067@c2.s-sub.org:8443?path=%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=backup.f-sub.cfd&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=backup.f-sub.cfd#[4959][SG][0][SS][None][FalconPolV2rayNG][2026-02-15][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@18.141.183.204:443#[8955][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.37:19999#[10929][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.229.105.31:443#[8951][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://904704c1-b571-47e5-e57f-a3b97017f4b9@134.209.96.223:443?encryption=none&amp;security=tls&amp;sni=nvida.vlessvmessxray.click&amp;type=ws&amp;host=nvida.vlessvmessxray.click&amp;path=%2F#[4713][SG][0][SS][None][xrayproxy][2023-05-29][2026-12-25 03:41]
+ss://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY5LjE5Ny4xNDIuMjIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBWcG5fVGVocmFuIPCflIYg2qnYp9mG2KfZhCDYqtmE2q/Ysdin2YUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9<br/>vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY5LjE5Ny4xNDIuMjIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBWcG5fVGVocmFuIPCflIYg2qnYp9mG2KfZhCDYqtmE2q/Ysdin2YUiLCJzY3kiOiJhdXRvIiwic25pIjoiMTY5LjE5Ny4xNDIuMjIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=<br/>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[13799][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#[10285][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#[9882][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:806#[6402][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6ZkcyYXJ0VW1IZk5UMmNYN0AxMDMuMTcyLjExNi45NDo5MDE4#[9005][SG][0][SS][None][yaney_01][2024-01-22][2026-12-28 03:42]
 
-ss://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&amp;encryption=none&amp;pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=e148f71a25c7f167#[1039][SG][0][SS][None][marambashi][2026-12-12][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9874][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.254.199.122:443#[9261][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[14166][SG][0][SS][None][proxy_mtm][2026-12-20][2026-12-28 03:42]
 
-ss://eyJhZGQiOiIxNzIuMTExLjE0Ni42NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiIwNWI4Yzc4My03ZjU5LTQ3ZjktOTkyMy0wNmE0NjU2NzlmNmEiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvdm1lc3MvIiwicGNzIjoiIiwicG9ydCI6IjgwIiwicHMiOiJNVE1WUE4tMzAxNyIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoiLS0tIiwidiI6IjIiLCJ2Y24iOiIifQ==<br/>ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.158.197:18888#[15291][SG][0][SS][None][proxy_mtm][2026-12-16][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.177.216:443#[8947][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[15661][SG][0][SS][None][free1_vpn][2026-12-20][2026-12-25 03:41]
+ss://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?security=reality&amp;encryption=none&amp;pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=0123456789abcdef#[412][SG][0][SS][None][hopev2ray][2026-11-26][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.138:802#[6408][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.191.190:443#[8948][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@18.142.183.235:443#[9228][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&amp;encryption=none&amp;pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gateway.icloud.com&amp;sid=b2efed6d157e7bb0#[12186][SG][0][SS][None][v2rayNG_Matsuri][2026-12-15][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#[10967][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@3.0.148.195:443#[8957][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.2.160:443#[9211][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://Telegram-Parsashonam-11@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;encryption=none&amp;extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;insecure=0&amp;host=p4r34m.hendevaneh.sbs&amp;type=xhttp&amp;allowInsecure=0&amp;sni=p4r34m.hendevaneh.sbs#[5840][SG][0][SS][None][Parsashonam][2026-06-04][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6ZkcyYXJ0VW1IZk5UMmNYN0AxMDMuMTcyLjExNi45NDo5MDE4#[9349][SG][0][SS][None][yaney_01][2024-01-22][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9872][SG][0][SS][None][Outline_ir][2026-12-16][2026-12-28 03:42]
 
-ss://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&amp;encryption=none&amp;pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&amp;headerType=none&amp;fp=chrome&amp;spx=%2F&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=5.223.74.174&amp;sid=36151c48e28cfb65#[1028][SG][0][SS][None][daredevill_404][2026-09-27][2026-12-25 03:41]
+ss://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[3784][SG][0][SS][None][v2rayNG_Matsuri][2026-12-23][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.214.212.124:443#[9215][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[13190][SG][0][SS][None][VmessProtocol][2026-12-17][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6TTN0MlpFUWNNR1JXQmpSYQ==@103.172.116.6:9011#[9160][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&amp;encryption=none&amp;pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&amp;headerType=none&amp;fp=chrome&amp;spx=%2F&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=5.223.74.174&amp;sid=36151c48e28cfb65#[1004][SG][0][SS][None][daredevill_404][2026-09-27][2026-12-28 03:42]
 
-ss://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[4289][SG][0][SS][None][hopev2ray][2026-09-24][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.163.54:443#[8944][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[14667][SG][0][SS][None][VmessProtocol][2026-12-17][2026-12-25 03:41]
+ss://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aD9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkBmbHl2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[14007][SG][0][SS][None][flyv2ray][2026-12-04][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#[10355][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[9355][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[10930][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-25 03:41]
+ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[13193][SG][0][SS][None][marambashi][2026-12-17][2026-12-28 03:42]
 
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[3211][SG][0][SS][None][marambashi][2026-12-17][2026-12-25 03:41]
+ss://eyJhZGQiOiIzOC4xMTAuMS4yNDYiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6IiIsImlkIjoiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwiaW5zZWN1cmUiOiIwIiwibmV0IjoidGNwIiwicGF0aCI6IiIsInBjcyI6IiIsInBvcnQiOiIxODAwMCIsInBzIjoi8J+HuvCfh7hAUnh2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIiwidmNuIjoiIn0=<br/><br/>vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[13954][SG][0][SS][None][rxv2ray][2026-12-21][2026-12-28 03:42]
 
-ss://eyJhZGQiOiIxNzIuNjcuMTkwLjE2NCIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiIiwiaWQiOiI2YTg5YTIxNS0yMmJmLTRiZDctOTY0Mi1iOTViMmUwOTU4M2EiLCJpbnNlY3VyZSI6IjAiLCJuZXQiOiJ3cyIsInBhdGgiOiIvaGxzL2NjdHY1cGhkLm0zdTgiLCJwb3J0IjoiNDQzIiwicHMiOiLinIVAdm1lc3Nwcm90b2NvbCIsInNjeSI6ImF1dG8iLCJzbmkiOiJndWFud2FuZy5hd3Nuby5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==<br/><br/>vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&amp;encryption=none&amp;pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=f85930b7b7fd1b57#[15319][SG][0][SS][None][VmessProtocol][2026-12-16][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.179.221.54:443#[8974][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&amp;encryption=none&amp;pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gateway.icloud.com&amp;sid=b2efed6d157e7bb0#[13638][SG][0][SS][None][v2rayNG_Matsuri][2026-12-15][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#[9360][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpKVTJxMTZWYnplUHNkYXNaRWJQWFdU@194.87.41.228:443#[6493][SG][0][SS][None][v2rayNG_Matsuri][2026-12-07][2026-12-25 03:41]
+ss://904704c1-b571-47e5-e57f-a3b97017f4b9@134.209.96.223:443?encryption=none&amp;security=tls&amp;sni=nvida.vlessvmessxray.click&amp;type=ws&amp;host=nvida.vlessvmessxray.click&amp;path=%2F#[4695][SG][0][SS][None][xrayproxy][2023-05-29][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6eTlWVVJ5TnpKV05SWUVHUQ==@103.172.116.5:9008#[9372][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#[9941][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[10284][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://eyJhZGQiOiIxODguMTE0Ljk2LjEiLCJhaWQiOiIwIiwiYWxwbiI6IiIsImZwIjoiIiwiaG9zdCI6Ind3dy53aW5kb3dzbXNpZG93bmxvYWRzLmNvbSIsImlkIjoiODBiZTJkZWItM2IyNy00Nzc1LTliZDEtN2YyYTJiOWMyNjFiIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3RydXRoIiwicG9ydCI6IjQ0MyIsInBzIjoiQFZwbl9UZWhyYW4g8J+SoCDaqdin2YbYp9mEINiq2YTar9ix2KfZhSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c21zaWRvd25sb2Fkcy5jb20iLCJ0bHMiOiJ0bHMiLCJ0eXBlIjoiLS0tIiwidiI6IjIifQ==<br/>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[13844][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.251.168.143:443#[9259][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9878][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.191.190:443#[9220][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.250.54.18:443#[8953][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTowMzI0MQ%3D%3D@sgmob222.asuscomm.com:8899#[6049][SG][0][SS][None][free4allVPN][2025-10-21][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#[9399][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YzNOdEhKNXVqVjJ0R0Rmag==@103.172.116.5:9084#[9292][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQGZseXYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLz9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiQGZseXYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aD9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkBmbHl2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[13775][SG][0][SS][None][flyv2ray][2026-12-03][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#[10279][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.174.243:443#[8946][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6MWU1MTExNjk5YzQ1NDk2ZGE4NDExMmYzNWRiNjY1YzQ=@165.232.169.142:29332#[9114][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[13188][SG][0][SS][None][free1_vpn][2026-12-17][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YUxwUXRmRVplNDQ1UXlIaw==@103.172.116.5:9098#[9207][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://024cf4e8-fa64-44ea-b22f-c28437120563@43.174.247.63:443?path=%2F51544%2Fws&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.HgOBFNZBsI-IbLuV7IeOJbMRNb9CodLXi3YDHVWPWQU&amp;insecure=0&amp;host=ded1ws.samcdn.shop&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=msydjt.com#[113][SG][0][SS][None][shh_proxy][2026-10-29][2026-12-28 03:42]
 
-ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[14668][SG][0][SS][None][marambashi][2026-12-18][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.88.106.73:19999#[9274][SG][0][SS][None][rxv2ray][2026-12-04][2026-12-28 03:42]
 
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[3212][SG][0][SS][None][flyv2ray][2026-12-03][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.46.196:443#[8942][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[10916][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-25 03:41]
+ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.4:8080#[12316][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.200.86:443#[9221][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9873][SG][0][SS][None][v2rayNG_Matsuri][2026-12-23][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[10917][SG][0][SS][None][v2rayNG_Matsuri][2026-12-07][2026-12-25 03:41]
+ss://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[4273][SG][0][SS][None][hopev2ray][2026-09-13][2026-12-28 03:42]
 
-ss://024cf4e8-fa64-44ea-b22f-c28437120563@43.174.247.63:443?path=%2F51544%2Fws&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.HgOBFNZBsI-IbLuV7IeOJbMRNb9CodLXi3YDHVWPWQU&amp;insecure=0&amp;host=ded1ws.samcdn.shop&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=msydjt.com#[121][SG][0][SS][None][shh_proxy][2026-10-29][2026-12-25 03:41]
+ss://eyJhZGQiOiJtaW5kLWFjaGlldmUtcG9zc2Vzc2lvbi1yZXNvdXJjZS50cnljbG91ZGZsYXJlLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoibWluZC1hY2hpZXZlLXBvc3Nlc3Npb24tcmVzb3VyY2UudHJ5Y2xvdWRmbGFyZS5jb20iLCJpZCI6IjJhNGQyNGJmLTM2N2EtNDk1MS1iZmU2LTUwYzdhMGJkYjVlYSIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii8yYTRkMjRiZi0zNjdhLTQ5NTEtYmZlNi01MGM3YTBiZGI1ZWEtdm0iLCJwY3MiOiIiLCJwb3J0IjoiNDQzIiwicHMiOiJAUnh2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJtaW5kLWFjaGlldmUtcG9zc2Vzc2lvbi1yZXNvdXJjZS50cnljbG91ZGZsYXJlLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/><br/>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.88.106.73:19999#[14035][SG][0][SS][None][rxv2ray][2026-12-05][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6UVdERHZWRTlucE51clFmQQ==@103.172.116.5:9026#[9172][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[9876][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0YjZiYzZjYTVhOGRjODYw@43.160.157.206:18888#[5979][SG][0][SS][None][proxy_mtm][2026-12-16][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.2.160:443#[8941][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.74:19999#[10288][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@91.124.168.9:19999#[9660][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.212.199.120:443#[9210][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.74:19999#[9883][SG][0][SS][None][Outline_Vpn][2026-11-21][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6VVdaUWVMUldua3Fna3NlcQ==@103.172.116.6:9032#[9193][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[3173][SG][0][SS][None][marambashi][2026-12-17][2026-12-28 03:42]
 
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.4:8080#[13772][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.73:19999#[9871][SG][0][SS][None][Outline_Vpn][2026-11-19][2026-12-28 03:42]
 
-ss://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[1116][SG][0][SS][None][Outline_Vpn][2026-11-21][2026-12-25 03:41]
+ss://Telegram-Parsashonam-2@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=p4r34m.hendevaneh.sbs&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=p4r34m.hendevaneh.sbs#[5856][SG][0][SS][None][Parsashonam][2026-05-28][2026-12-28 03:42]
 
-ss://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[3822][SG][0][SS][None][Outline_Vpn][2026-12-23][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.200.86:443#[8949][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10919][SG][0][SS][None][Outline_ir][2026-12-16][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.107.47:19999#[9358][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10920][SG][0][SS][None][v2rayNG_Matsuri][2026-12-23][2026-12-25 03:41]
+ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[3174][SG][0][SS][None][flyv2ray][2026-12-03][2026-12-28 03:42]
 
-ss://eyJhZGQiOiIxNTQuNDcuMTkuMjI1IiwiYWlkIjoiMCIsImFscG4iOiIiLCJmcCI6IiIsImhvc3QiOiIiLCJpZCI6IjVjMDQwZjFkLTQ1ZGItNDNiZC04ZDQ2LWU0OTUwZTQzMzczNSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwY3MiOiIiLCJwb3J0IjoiMTI3MCIsInBzIjoiQGZseXYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6InhtZmhscHkuY29tIiwidGxzIjoidGxzIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vmess://eyJhZGQiOiI1Ny4xMjkuMTMyLjIyMyIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiZ29vZ2xlLmNvbSIsImlkIjoiYTI1Y2JmMTEtMjkwOC00YTFiLWEzYTgtOWE1NzE3NzdkY2EzIiwiaW5zZWN1cmUiOiIwIiwibmV0Ijoid3MiLCJwYXRoIjoiL3ZtZXNzLz9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI4MCIsInBzIjoiQGZseXYycmF5Iiwic2N5IjoiYXV0byIsInNuaSI6IiIsInRscyI6IiIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vmess://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aD9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkBmbHl2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[15257][SG][0][SS][None][flyv2ray][2026-12-03][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@18.142.183.235:443#[8956][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.2.160:443#[9212][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.254.199.122:443#[8978][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.37:19999#[10928][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[9881][SG][0][SS][None][v2rayNG_Matsuri][2026-12-21][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0%3D@149.88.106.73:19999#[10207][SG][0][SS][None][rxv2ray][2026-12-04][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMjAyLjc5LjE3MS4xNTciLCAiYWlkIjogNjQsICJob3N0IjogIiIsICJpZCI6ICJmYjM1ODNhMy03NzE3LTRmZTUtOTE0Ni0zMzAxODYxZjlmNDEiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3BhdGgvMjQzNTM1MzIyOTA2IiwgInBvcnQiOiA0NDMsICJwcyI6ICJbNjU0XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@158.173.142.9:19999#[10966][SG][0][SS][None][Outline_ir][2026-12-20][2026-12-25 03:41]
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIzMV1bU0ddWzBdW1ZNRVNTXVtOb25lXVttZnRpemldWzIwMjQtMTAtMjZdWzIwMjYtMTItMjggMDM6NDJdIiwgImFkZCI6ICIxNDMuOTIuNDIuNjUiLCAicG9ydCI6ICIyOTAyIiwgImlkIjogIjY0MGMxMDc3LWQxMGItNDIyNS1hOWZiLWQzZTljM2NlN2EwMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiaHR0cCIsICJob3N0IjogIndybWVsbXd4bGYuZ2t0ZXZscnF6bndxcW96eS5mYWJwZnM2Nmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCAicGF0aCI6ICIvIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiJ9
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:808#[6404][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJbMTUyNV1bU0ddWzBdW1ZNRVNTXVtOb25lXVt2MnJheTFfbmddWzIwMjYtMTItMTZdWzIwMjYtMTItMjggMDM6NDJdIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@158.173.142.9:19999#[10356][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzEwMTFdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAiYWRkIjogIjkxLjEyNC4xNjguNiIsICJwb3J0IjogMTEzNzEsICJhaWQiOiAwLCAic2N5IjogImF1dG8iLCAibmV0IjogInRjcCIsICJ0eXBlIjogIm5vbmUiLCAidGxzIjogInRscyIsICJpZCI6ICI1YzA0MGYxZC00NWRiLTQzYmQtOGQ0Ni1lNDk1MGU0MzM3MzUiLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAieG1maGxweS5jb20ifQ==
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@18.141.183.204:443#[9227][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTU3LjIzMC4zNi4yMzUiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImI0ODRkNTc2LWIzZTMtNGFjNS1iMTA4LTg4YTMwMGRmZTdlMyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvZ3JhcGhxbCIsICJwb3J0IjogODAsICJwcyI6ICJbNTE3XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[15663][SG][0][SS][None][flyv2ray][2026-12-20][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTA5LjEyMy4yMzcuNDEiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjAzYTc3MzYwLTgwOGQtMTFlZC1iNzM2LTIwNWM2ZDVmNWQ3OCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvZmFzdHNzaCIsICJwb3J0IjogODAsICJwcyI6ICJbNDMzXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[10932][SG][0][SS][None][v2rayNG_Matsuri][2026-12-21][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTgwLjIxNS4xMzAuMTIzIiwgImFpZCI6IDAsICJob3N0IjogIjE4MC4yMTUuMTMwLjEyMyIsICJpZCI6ICIxODE0NzJlZC0wYmI3LTQzYmUtZGNjYi03NGFjYTJiMzNlZDUiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTE1ODQsICJwcyI6ICJbNjA4XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.138:811#[6412][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTQ2LjE5MC44Mi4yNDEiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImVlNzZjZWNmLTEyMTktNDJiZS1hZTNmLTZiODA3N2U0Y2FjYyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInBvcnQiOiA0NDMsICJwcyI6ICJbNDg5XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://YWVzLTI1Ni1jZmI6OVh3WXlac0s4U056UUR0WQ==@103.172.116.6:9059#[9115][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiWzE1MjFdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
 
-ss://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[3821][SG][0][SS][None][v2rayNG_Matsuri][2026-12-23][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTAzLjI1My4yNi4xMzQiLCAiYWlkIjogNCwgImhvc3QiOiAiZWVoN2lld2UuY29tIiwgImlkIjogImFiYTUwZGQ0LTU0ODQtM2IwNS1iMTRhLTQ2NjFjYWY4NjJkNSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvd3MiLCAicG9ydCI6IDQ0MywgInBzIjogIlszOTldW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2UsICJzbmkiOiAiZWVoN2lld2UuY29tIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[10283][SG][0][SS][None][None][Unknown][Unknown]
+vmess://eyJhZGQiOiAiMTQzLjE5OC4yMTkuMTgyIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJlOWM0Y2U1Mi05YTc4LTQzODEtYjZmOC0yMzM1MGJjNGQ2MDYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3YycmF5IiwgInBvcnQiOiA4MCwgInBzIjogIls0ODVdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.215.177.216:443#[9219][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTAzLjI1My4yNi4yMCIsICJhaWQiOiA0LCAiaG9zdCI6ICJ6ZWNqay5jb20iLCAiaWQiOiAiYWJhNTBkZDQtNTQ4NC0zYjA1LWIxNGEtNDY2MWNhZjg2MmQ1IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi93cyIsICJwb3J0IjogNDQzLCAicHMiOiAiWzQwMF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwgInNuaSI6ICJ6ZWNqay5jb20ifQ==
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10923][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTI5LjE1MC40NC42NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZGEyNTdlNzMtZjAyYi00NWFiLTk5MTYtN2JhZjE1NGM0N2EzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9qaG5kc21sYW5qMTEyMjMiLCAicG9ydCI6IDQ2MDc1LCAicHMiOiAiWzQ0M11bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.213.46.196:443#[9214][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiOC4yMjIuMTU0LjExMCIsICJ2IjogMiwgInBzIjogIlsxMzIxXVtTR11bMF1bVk1FU1NdW05vbmVdW3lhbmV5XzAxXVsyMDI0LTAzLTAzXVsyMDI2LTEyLTI4IDAzOjQyXSIsICJwb3J0IjogIjU3MDM1IiwgImlkIjogIjI1ZmZkODkyLTBlYmYtNGUyOS05OGM1LWRmYmE4OGZkNzE0YyIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICIifQ==
 
-ss://eyJhZGQiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0Ijoid3d3LndpbmRvd3NzZWFyY2h0b29scy5jb20iLCJpZCI6ImJhMTExNmUyLThjMmYtNGUzZC04ZTUwLWM5NTQzNjBjZjk3MCIsImluc2VjdXJlIjoiMCIsIm5ldCI6IndzIiwicGF0aCI6Ii90cnV0aD9lZCNUZWxlZ3JhbS0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVC0tLVBMQU5CX05FVCIsInBjcyI6IiIsInBvcnQiOiI0NDMiLCJwcyI6IkBmbHl2MnJheSIsInNjeSI6ImF1dG8iLCJzbmkiOiJ3d3cud2luZG93c3NlYXJjaHRvb2xzLmNvbSIsInRscyI6InRscyIsInR5cGUiOiItLS0iLCJ2IjoiMiIsInZjbiI6IiJ9<br/>vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[15509][SG][0][SS][None][flyv2ray][2026-12-04][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTgwLjIxNS4xMzAuMTIzIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJjNTQxNGZlMC0wMThiLTQ3M2EtYWEzYi1mMjEwZjJiYTQyZjUiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogNDY0NTIsICJwcyI6ICJbNjA3XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.37:19999#[10927][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMjAyLjc5LjE3Mi41MyIsICJhaWQiOiA2NCwgImhvc3QiOiAiIiwgImlkIjogIjMwMjE2MjA2LTE0YjctNDBlNy05OTVkLTYxYzEyMTliYTU4NCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvcGF0aC8yMjAxMjgwNzExMDAiLCAicG9ydCI6IDQ0MywgInBzIjogIls2NTVdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogInRscyIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.73:19999#[10280][SG][0][SS][None][DeamNet_Proxy][2026-12-21][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTc0LjEzOC4yNS4xODciLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImE1YzgwNGFhLThhNGQtNGZkMi05N2ExLTRmMGNjMTM4NDk1MyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvaGthYTAiLCAicG9ydCI6IDg4ODAsICJwcyI6ICJbNjAyXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:810#[6406][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTU5LjIyMy4zMi4yMzAiLCAiYWlkIjogNCwgImhvc3QiOiAiIiwgImlkIjogImQwMTk0ODRjLTIxODEtNGQ0YS1hMGZiLTMwMmE1NTM1MTE1NiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvY2N0djEzL2hkLm0zdTgiLCAicG9ydCI6IDgwODAsICJwcyI6ICJbNTIyXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[14669][SG][0][SS][None][marambashi][2026-12-17][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTUyLjY5LjIxMS4yMzUiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImQzNDU5MTZmLTE2NzMtNGE5OC1mMzdkLTQ5MzU3Yzg0Y2UwMyIsICJuZXQiOiAiaHR0cCIsICJwYXRoIjogIiIsICJwb3J0IjogODAsICJwcyI6ICJbNTA4XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[3210][SG][0][SS][None][rxv2ray][2026-12-05][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiOC4yMTkuNTguNTgiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjkxNjQ2ZjlhLWI0ZTktNGFjYS1iZmUzLTg4OTJiM2U1OGZlNyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvcmF5IiwgInBvcnQiOiA0NDMsICJwcyI6ICJbMzYyXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOeEVEejZRVThIaFV2T1ZQaXB5amV4@18.139.206.83:60626#[6534][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiWzE1MjJdW1NHXVswXVtWTUVTU11bTm9uZV1bdjJyYXlOR19NYXRzdXJpXVsyMDI2LTEyLTI3XVsyMDI2LTEyLTI4IDAzOjQyXSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiMTQ5Ljg4LjIzLjIwMiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[10281][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTguMTQzLjEyMy4zNSIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiNjhkZjQ4MzgtNDZkMC00YjViLWMzZjAtYTQwZWM3MDYzMjQ1IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDgwLCAicHMiOiAiWzYwNV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
 
-ss://cmM0LW1kNToxNGZGUHJiZXpFM0hEWnpzTU9yNg==@68.183.227.4:8080#[13771][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTA0LjI0OC4xNDguMTQ3IiwgImFpZCI6IDEsICJob3N0IjogIjEwNC4yNDguMTQ4LjE0NyIsICJpZCI6ICJhZTc0ODZmOS1kN2I3LTRmMjYtOTdhMC1kYzViMDkzZGZhODkiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMjE4ODgsICJwcyI6ICJbNDIwXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10924][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJbMTUyNF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtmcmVlMV92cG5dWzIwMjYtMTItMTZdWzIwMjYtMTItMjggMDM6NDJdIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
 
-ss://Telegram-Parsashonam-2@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=p4r34m.hendevaneh.sbs&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=p4r34m.hendevaneh.sbs#[5905][SG][0][SS][None][Parsashonam][2026-05-28][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjE1NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIxMzkuOTkuNjEuMTU0IiwgImlkIjogIjkzMmExZjBkLWY1Y2UtNDE4ZC04NTYwLWM4OGY1M2M1MzRiOSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MiLCAicG9ydCI6IDgwLCAicHMiOiAiWzQ2Ml1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpURkVsRzJGVnF5cUc@176.97.64.144:8388#[6656][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTUuMjM1LjIwMi4xOTYiLCAiYWlkIjogMCwgImhvc3QiOiAiMTUuMjM1LjIwMi4xOTYiLCAiaWQiOiAiNjZmN2FmMTYtOWQyMC00ZGYyLTk4NDktMGY2NWE4YmI1NTI3IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDgwLCAicHMiOiAiWzUwMV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@81.90.189.41:801#[6471][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjUzIiwgImFpZCI6IDAsICJob3N0IjogIjEzOS45OS42MS41MyIsICJpZCI6ICJjZTM4NjhhNC1lMmNhLTRhNmYtODczMS1lN2U4OGQwOTg4ODYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogODAsICJwcyI6ICJbNDY0XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.106.74:19999#[10925][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTI5LjE1MC40NC42NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZGEyNTdlNzMtZjAyYi00NWFiLTk5MTYtN2JhZjE1NGM0N2EzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9qaG5kc21sYW5qMTEyMjMiLCAicG9ydCI6IDQ2MDc1LCAicHMiOiAiWzQ0Ml1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
 
-ss://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?security=reality&amp;encryption=none&amp;pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=0123456789abcdef#[414][SG][0][SS][None][hopev2ray][2026-11-26][2026-12-25 03:41]
+vmess://eyJ2IjogbnVsbCwgInBzIjogIlsxMDM1XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgImFkZCI6ICIxNTguMTczLjE0Mi44IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogbnVsbCwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiQG1lbGlwcm94eXkifQ==
 
-ss://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&amp;type=ws&amp;security=tls&amp;sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&amp;fp=chrome&amp;host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&amp;path=%2F@Marisa_kristi#[13585][SG][0][SS][None][DeamNet_Proxy][2026-12-21][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTUuMjM1LjE5Mi4xOTYiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjM3MDFkZWQzLTA5YmEtNDE1NC05NzBkLWE5ZjRhMDkwYTM4MiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MiLCAicG9ydCI6IDgwLCAicHMiOiAiWzUwMF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
 
-ss://%40awlix_ir@213.163.207.91:443?type=tcp&amp;encryption=none&amp;path=%2F&amp;headerType=http&amp;security=none#[1][SG][0][SS][None][Awlix_ir][2026-09-09][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogIlsxNTIzXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@13.229.105.31:443#[9223][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJ2IjogbnVsbCwgInBzIjogIlsxMDM2XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgImFkZCI6ICIxNTguMTczLjE0Mi44IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogbnVsbCwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiQG1lbGlwcm94eXkifQ==
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@3.0.148.195:443#[9230][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTU5LjIyMy45NC4xNTYiLCAiYWlkIjogNjQsICJob3N0IjogIiIsICJpZCI6ICI1MzM3MjRhZC01OGVmLTQxNDctODhkYy05ZGE1MjNjMTVmYzQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2FudGkxMy56aW5nZmFzdC52biIsICJwb3J0IjogODAsICJwcyI6ICJbNTIzXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.138:807#[6411][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjUzIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJjZTM4NjhhNC1lMmNhLTRhNmYtODczMS1lN2U4OGQwOTg4ODYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogODAsICJwcyI6ICJbNDYzXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo0SHViMmY5SnloRUN5QXEyT3BtME5T@51.79.161.232:443#[5959][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTcyLjIzNy43MC4yMjYiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjA0NjIxYmFlLWFiMzYtMTFlYy1iOTA5LTAyNDJhYzEyMDAwMiIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjIyMzI0IiwgInBzIjogIlsxNjE3XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.138:805#[6410][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiMTI4LjE5OS4yNDMuMTU3IiwgInYiOiAyLCAicHMiOiAiWzE0NzJdW1NHXVswXVtWTUVTU11bTm9uZV1beWFuZXlfMDFdWzIwMjQtMDQtMTBdWzIwMjYtMTItMjggMDM6NDJdIiwgInBvcnQiOiAiODA4MCIsICJpZCI6ICJiZGQyMjg0MS1jNGQyLTRhYTgtYWNmMi05NWFhOTEyNWYxNTkiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAicGF0aCI6ICIvIn0=
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.254.129.246:443#[9260][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vmess://eyJhZGQiOiAiOC4yMTQuMzMuMTU4IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJjYjgxZTZhYi0xZDgzLTRhYzEtZjBhZC1hZTVjMmE3YzI5ZWYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogODAsICJwcyI6ICJbMzYxXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
 
-ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[14670][SG][0][SS][None][marambashi][2026-12-17][2026-12-25 03:41]
+vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIzMl1bU0ddWzBdW1ZNRVNTXVtOb25lXVttZnRpemldWzIwMjQtMTAtMTVdWzIwMjYtMTItMjggMDM6NDJdIiwgImFkZCI6ICIxNDMuOTIuNDIuNjUiLCAicG9ydCI6ICIyOTAyIiwgImlkIjogIjY0MGMxMDc3LWQxMGItNDIyNS1hOWZiLWQzZTljM2NlN2EwMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiaHR0cCIsICJob3N0IjogIndybWVsbXd4bGYuZ2t0ZXZscnF6bndxcW96eS5mYWJwZnM2Nmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCAicGF0aCI6ICIvIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiJ9
 
-ss://YWVzLTI1Ni1jZmI6S25KR2FkM0ZxVHZqcWJhWA==@103.172.116.6:9014#[9147][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vless://690ad3be-991b-4a2c-b351-42dd06789d03@162.128.71.118:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=3ZKNZEktRaPxt-XoWmx68EGsFwglnICVkvIl96973iA&security=reality&sid=4014ce9b0d82ad9d&sni=www.bing.com&type=tcp#[6208][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1jZmI6YW1hem9uc2tyMDU=@54.179.221.54:443#[9256][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&amp;encryption=none&amp;pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gateway.icloud.com&amp;sid=b2efed6d157e7bb0#[10425][SG][0][VLESS][None][v2rayNG_Matsuri][2026-12-15][2026-12-28 03:42]
 
-ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@149.88.106.74:19999#[10282][SG][0][SS][None][DeamNet_Proxy][2026-12-20][2026-12-25 03:41]
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.81:8443?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp&encryption=none#[5193][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:801#[6399][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vless://e627a516-1933-4eb0-aab9-8bc5083ddc7c@142.249.63.51:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=0D-2QEVYRsETU6kMLm5O89Y01P8hiXqCaaOGxvzyeD4&sid=75f8e8aa8cebf3d9#[11908][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[4290][SG][0][SS][None][hopev2ray][2026-09-13][2026-12-25 03:41]
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12514][SG][0][VLESS][None][flyv2ray][2026-12-20][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.136:809#[6405][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[6159][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY5LjE5Ny4xNDIuMjIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBWcG5fVGVocmFuIPCflIYg2qnYp9mG2KfZhCDYqtmE2q/Ysdin2YUiLCJzY3kiOiJhdXRvIiwic25pIjoiIiwidGxzIjoiIiwidHlwZSI6Im5vbmUiLCJ2IjoiMiJ9<br/>vmess://eyJhZGQiOiIxNjkuMTk3LjE0Mi4yMiIsImFpZCI6IjAiLCJhbHBuIjoiIiwiZnAiOiIiLCJob3N0IjoiMTY5LjE5Ny4xNDIuMjIiLCJpZCI6ImY4YzhkYzNkLTBkMzctNDZiMC04YjM0LWE3MjMyODgyZmNmZSIsImluc2VjdXJlIjoiMCIsIm5ldCI6InRjcCIsInBhdGgiOiIiLCJwb3J0IjoiMTgwMDAiLCJwcyI6IkBWcG5fVGVocmFuIPCflIYg2qnYp9mG2KfZhCDYqtmE2q/Ysdin2YUiLCJzY3kiOiJhdXRvIiwic25pIjoiMTY5LjE5Ny4xNDIuMjIiLCJ0bHMiOiIiLCJ0eXBlIjoibm9uZSIsInYiOiIyIn0=<br/>ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@149.88.107.47:19999#[15289][SG][0][SS][None][vpn_tehran][2026-12-05][2026-12-25 03:41]
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12513][SG][0][VLESS][None][v2ray1_ng][2026-12-20][2026-12-28 03:42]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpHIXlCd1BXSDNWYW8=@217.197.161.138:804#[6409][SG][0][SS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+vless://Telegram-Parsashonam@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=Parsashonam.atlasq.ir&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=Parsashonam.atlasq.ir#[8531][SG][0][VLESS][None][Parsashonam][2026-05-26][2026-12-28 03:42]
 
-ss://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[14666][SG][0][SS][None][v2ray1_ng][2026-12-17][2026-12-25 03:41]
+vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#[6967][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://259253f0-1c3e-42e3-a12e-2badd0a1f5bb@142.91.101.39:627?encryption=none&amp;type=ws&amp;security=tls&amp;sni=3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev&amp;fp=chrome&amp;host=3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev&amp;path=%2F@Marisa_kristi#[956][SG][0][SS][None][DeamNet_Proxy][2026-12-21][2026-12-25 03:41]
+vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?sni=m.zoom.us&alpn=h2&fp=chrome&security=tls#[10634][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-ss://71ad99e4-04a6-40fa-a935-bf64a0911da7@assets.media.static.cloud.cdn.sync.node.sg1.singapore.region01.network.resources.files.content.server.accesspoint.main.moaidownloader.info:5070?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=refersion.com&amp;fp=chrome&amp;pbk=xY35YNLF8ZcwuN-lL4Sku3yDB0M-vu1QX6i20MsrTmI&amp;spx=%2F&amp;allowInsecure=1&amp;type=tcp&amp;headerType=none#[4014][SG][0][SS][None][v2rayngvp][2025-07-08][2026-12-25 03:41]
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12517][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTUyLjY5LjIxMS4yMzUiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImQzNDU5MTZmLTE2NzMtNGE5OC1mMzdkLTQ5MzU3Yzg0Y2UwMyIsICJuZXQiOiAiaHR0cCIsICJwYXRoIjogIiIsICJwb3J0IjogODAsICJwcyI6ICJbMTEzOV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://71ad99e4-04a6-40fa-a935-bf64a0911da7@assets.media.static.cloud.cdn.sync.node.sg1.singapore.region01.network.resources.files.content.server.accesspoint.main.moaidownloader.info:5070?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=refersion.com&amp;fp=chrome&amp;pbk=xY35YNLF8ZcwuN-lL4Sku3yDB0M-vu1QX6i20MsrTmI&amp;spx=%2F&amp;allowInsecure=1&amp;type=tcp&amp;headerType=none#[6472][SG][0][VLESS][None][v2rayngvp][2025-07-08][2026-12-28 03:42]
 
-vmess://eyJ2IjogbnVsbCwgInBzIjogIlsyMTY2XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgImFkZCI6ICIxNTguMTczLjE0Mi44IiwgInBvcnQiOiAxMjcwLCAiaWQiOiAiNWMwNDBmMWQtNDVkYi00M2JkLThkNDYtZTQ5NTBlNDMzNzM1IiwgImFpZCI6ICIwIiwgInNjeSI6ICJhdXRvIiwgIm5ldCI6ICJ0Y3AiLCAidHlwZSI6IG51bGwsICJob3N0IjogbnVsbCwgImFscG4iOiBudWxsLCAicGF0aCI6ICIvIiwgInRscyI6ICJ0bHMiLCAic25pIjogInhtZmhscHkuY29tIiwgImZwIjogbnVsbCwgIm5hbWUiOiAiQG1lbGlwcm94eXkifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[5190][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTguMTQzLjEyMy4zNSIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiNjhkZjQ4MzgtNDZkMC00YjViLWMzZjAtYTQwZWM3MDYzMjQ1IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDgwLCAicHMiOiAiWzE1NTNdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@cpxaz1.azangooo.ir:443?mode=auto&path=/assets/cdn/b8Rt5nWe1Zh6/stream&security=tls&encryption=mlkem768x25519plus.random.0rtt.LZtVxZRxUiEPkbQ5tXJTVUYUABQka-CWjjusyxohnPJTbuscsIQ9IVcpW6IDnvGi5YUa6Hwabydb1zSkK0O8WHGoBhOnJ8oA-CsB3OVztTEb8vOniGB2VjUVcJTK34mlIjQUUhARwlRH8xYP8vqNQ3TL53unFPhqQWSOIoG08nyZS9YKdaEkLAR2ipRohqogpGc9QfTM3QtQM2GePaKDo1EGxJJqMERK-1HPxYR23TxIMgskkfZO1-TGWoEP90fJS0COZ_Owo9i0nmJtdJB62lKbAdg-kaIn_2KLzbg5-hIGaSg6SAKlVYRmfCcbPQZFJGCzj5Ee20a7hmO6TvwgSFour5lU8nJKxfeOI9OTc2yxRHwDPrBEHaJPi1ZeUra9ucKU3Qi6uQqSpkqoxdWIphln1RNmaIeX3xSfhZyvWLVFCXXEeBsNeqEl2now-koCJeGTrWYdVnUhfQXDBhISyhoU1MCZBVQMsdk16WleeDynZWgZQ0gx2Jk2ADHM1jK_cQK-dndqdzsCIrcWI3EOD-ymBsoxNSrJ9AFK7nxqqKoUAjOVyQMlJ4x3yzR6B-QjHapbM6Y8KuuuaLvPBAuR6lxj7Ooj6aVqfgGXiWKyYSMmoqEb9UFOeVq0IfBCe5gh2_S2XxCMZvlojTertLqO0KMX8_wxonwf3Lpbp1A87eoTWzJVjJlV_CZ4YKdl8LRiUcZY23RGHFgjsiCBiNSp_8KhNDhNuAmCxHa5aiYpiTCzNZonLFJf-AMM1QMfZVGbcfcAkNwBdwhBlnerltOcesWHlVdnPDK3AtpVxlGs-8hT_NhAIeB49Wii7AiFrKBKNAis1jbCwKC5maJequN8DtUqBUBmhls1uYmkJse8nRgmhLaYSnqoj6hShlUR0lskK3TErMs7_FSUWNPOodei5cotNkFt-zmEHbKNbKJ_LNQ3sgxChQVNNBO-97JmduNaWwyFGEcpwDIot1iPhDYMIyQaCLSZ_eRZNUK75sORNcI5aKFIcXXONhCVh7df3ZVJbXHAY6Z0B6uV5FjFquceSGycyoVdknAsCbp5bGSz5UBVd2SUmaZ0OpcrXXRe4xA6DKp-gOO1A6FK7OdA3zgGsVVsc_QPp6JPWvF0UhO8X0AhKAh-CoG5lmxa3lIPIZVWMyNABZM-FIareAU19kh9nmtlieFcY_ABgTuHeiE8g9uXGbBJ4uekE8kb95WJVyFVISc2bpObc-w9TeisJgwHtQQYVCFdVqFUKcXDEDkyRTxD5fCAsrJ1AIQRDHJ9KRCC3_Ed2uk7CAGezHIClLcH0Wcazzl5kMRQ0onPVSxtMrqLuhZD8ZYdRnJTmFYVMcUc6IpQK4wfGtOO45EwPGZQOOMIAJ2JKRIJW-VODjdlthYKGIN-REGdvFunPEnL-CMD0RC7hZKyFLxLSmhFB0Q6hzVosbtwPPQWcBHETaMgywJ7FbOUaXV3rVqoiSu_BVhEY6GTPmIesvYkILkWOMB7U8bAiliMomYr5OAPfYvPIuiC47iLi5wJxGCqT_JbMsksKJoDufbrgZaseArnOS2ttXczgvWVrYjMj7-wZfgxPXU&extra={"scMaxEachPostBytes":"2000000","scMinPostsIntervalMs":"10","xPaddingBytes":"40-400","xPaddingObfsMode":true,"xPaddingKey":"stream","xPaddingPlacement":"queryInHeader","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"cMaxReuseTimes":"16-64","maxConnections":"16","hMaxRequestTimes":"100-400","hMaxReusableSecs":"60-120"}}&insecure=0&host=decdn3.gymyoga.ir&type=xhttp&allowInsecure=0&sni=decdn3.gymyoga.ir#[675][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTA0LjI0OC4xNDguMTQ3IiwgImFpZCI6IDEsICJob3N0IjogIjEwNC4yNDguMTQ4LjE0NyIsICJpZCI6ICJhZTc0ODZmOS1kN2I3LTRmMjYtOTdhMC1kYzViMDkzZGZhODkiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMjE4ODgsICJwcyI6ICJbODAyXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12516][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJbMjc4MF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtmcmVlMV92cG5dWzIwMjYtMTItMTZdWzIwMjYtMTItMjUgMDM6NDFdIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
+vless://024cf4e8-fa64-44ea-b22f-c28437120563@43.174.247.63:443?path=%2F51544%2Fws&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.HgOBFNZBsI-IbLuV7IeOJbMRNb9CodLXi3YDHVWPWQU&amp;insecure=0&amp;host=ded1ws.samcdn.shop&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=msydjt.com#[178][SG][0][VLESS][None][shh_proxy][2026-10-29][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTUuMjM1LjE5Mi4xOTYiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjM3MDFkZWQzLTA5YmEtNDE1NC05NzBkLWE5ZjRhMDkwYTM4MiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MiLCAicG9ydCI6IDgwLCAicHMiOiAiWzExMjddW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11911][SG][0][VLESS][None][free1_vpn][2026-12-17][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjUzIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI2MGYzMGUyNi0wYWY3LTRiNjQtYmE5NC03MTQ1MGVkNzdlMjMiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3ZtZXNzIiwgInBvcnQiOiA4MCwgInBzIjogIls5ODFdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogZmFsc2UsICJzbmkiOiAiMTM5Ljk5LjYxLjUzIn0=
+vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[6966][SG][0][VLESS][None][hopev2ray][2026-09-13][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwb3J0IjogIjE4MDAwIiwgInBzIjogIlsyNzc5XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
+vless://2d1ad594-80a4-4bfb-87a6-038e39701f51@146.235.16.130:19825?encryption=none&flow=xtls-rprx-vision&fp=&pbk=GvvkY8xYb9QjvwvzYq_uNC4tOGd0DCxRnz6770-xgkI&security=reality&sid=6ba85179e30d4fc2&sni=sg2-8sb.6121999.dpdns.org&type=tcp#[1809][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTUuMjM1LjE0Ny4xODYiLCAiYWlkIjogMCwgImhvc3QiOiAiMTUuMjM1LjE0Ny4xODYiLCAiaWQiOiAiNmZlYTE2NDktNDI1Yi00MDkyLWJmNTMtMjk3OTIxNTJjOTI1IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9zc2hraXQvRXJ0dXNnODYvNjM1MDE0NjM4YzI2NC8iLCAicG9ydCI6IDgwLCAicHMiOiAiWzExMjVdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[5191][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTcyLjIzNy43MC4yMjYiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAiIiwgImlkIjogIjA0NjIxYmFlLWFiMzYtMTFlYy1iOTA5LTAyNDJhYzEyMDAwMiIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ0Y3AiLCAicGF0aCI6ICIiLCAicGNzIjogIiIsICJwb3J0IjogIjIyMzI0IiwgInBzIjogIlsyODc2XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[6158][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiWzI5N11bU0ddWzBdW1ZNRVNTXVtOb25lXVttZnRpemldWzIwMjQtMTAtMTVdWzIwMjYtMTItMjUgMDM6NDFdIiwgImFkZCI6ICIxNDMuOTIuNDIuNjUiLCAicG9ydCI6ICIyOTAyIiwgImlkIjogIjY0MGMxMDc3LWQxMGItNDIyNS1hOWZiLWQzZTljM2NlN2EwMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiaHR0cCIsICJob3N0IjogIndybWVsbXd4bGYuZ2t0ZXZscnF6bndxcW96eS5mYWJwZnM2Nmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCAicGF0aCI6ICIvIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[5186][SG][0][VLESS][None][flyv2ray][2026-12-03][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTU3LjIzMC4zNi4yMzUiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImI0ODRkNTc2LWIzZTMtNGFjNS1iMTA4LTg4YTMwMGRmZTdlMyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvZ3JhcGhxbCIsICJwb3J0IjogODAsICJwcyI6ICJbMTIxMV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://65dc1429-1d09-4392-8480-008f72b1a8e2@cnam2.avngshop.ir:2083?alpn=h3,h2&fm={"tcp":[{"type":"fragment","settings":{"packets":"1","lengths":["20-29"],"delays":["1-5"],"length":"20-29","delay":"1-5"}}],"udp":[{"type":"mkcp-legacy","settings":{"header":"wechat"}}]}&fp=chrome&type=xhttp&sni=cdn.altheora.ir&mode=auto&path=/&security=tls&encryption=mlkem768x25519plus.native.0rtt.gxuGD0poku24idjpYkv-lzcu_SthsppGEhlBP-T0MHk&extra={"scMaxEachPostBytes":"2000000","scMinPostsIntervalMs":"10","xPaddingBytes":"40-400","xPaddingObfsMode":true,"xPaddingPlacement":"queryInHeader","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"maxConnections":"16","cMaxReuseTimes":"16-64","hMaxReusableSecs":"60-120","hMaxRequestTimes":"100-400"}}&insecure=0&host=cdn.altheora.ir&allowInsecure=0#[6096][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTAzLjI1My4yNi4yMCIsICJhaWQiOiA0LCAiaG9zdCI6ICJ6ZWNqay5jb20iLCAiaWQiOiAiYWJhNTBkZDQtNTQ4NC0zYjA1LWIxNGEtNDY2MWNhZjg2MmQ1IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi93cyIsICJwb3J0IjogNDQzLCAicHMiOiAiWzY1MV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#[6968][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTI5LjIyNi4xNTcuMjIwIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJkOTg2NWQ2My1kOTVjLTQ1NGItYmEwNy04ZTg4YjgzOGE4MDEiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICI1OTEyMSIsICJwcyI6ICJbMjMzN11bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJodHRwIiwgInYiOiAiMiJ9
+vless://%40awlix_ir@213.163.207.91:443?type=tcp&amp;encryption=none&amp;path=%2F&amp;headerType=http&amp;security=none#[1][SG][0][VLESS][None][Awlix_ir][2026-09-09][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTI4LjE5OS4yNDMuMTU3IiwgInYiOiAyLCAicHMiOiAiWzI3MzBdW1NHXVswXVtWTUVTU11bTm9uZV1beWFuZXlfMDFdWzIwMjQtMDQtMTBdWzIwMjYtMTItMjUgMDM6NDFdIiwgInBvcnQiOiAiODA4MCIsICJpZCI6ICJiZGQyMjg0MS1jNGQyLTRhYTgtYWNmMi05NWFhOTEyNWYxNTkiLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAiIiwgInRscyI6ICJ0bHMiLCAicGF0aCI6ICIvIn0=
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[6157][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTE4LjEwNy40Ni4xNzMiLCAiYWlkIjogNjQsICJob3N0IjogIiIsICJpZCI6ICI0MTgwNDhhZi1hMjkzLTRiOTktOWIwYy05OGNhMzU4MGRkMjQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3BhdGgvMDgwNzEyMzQyMzEwIiwgInBvcnQiOiA0NDMsICJwcyI6ICJbOTE4XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11913][SG][0][VLESS][None][VmessProtocol][2026-12-17][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiWzI3NzhdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[5187][SG][0][VLESS][None][flyv2ray][2026-12-04][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTgwLjIxNS4xMzAuMTIzIiwgImFpZCI6IDAsICJob3N0IjogIjE4MC4yMTUuMTMwLjEyMyIsICJpZCI6ICIxODE0NzJlZC0wYmI3LTQzYmUtZGNjYi03NGFjYTJiMzNlZDUiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogMTE1ODQsICJwcyI6ICJbMTU1N11bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11915][SG][0][VLESS][None][marambashi][2026-12-17][2026-12-28 03:42]
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiWzI5Nl1bU0ddWzBdW1ZNRVNTXVtOb25lXVttZnRpemldWzIwMjQtMTAtMjZdWzIwMjYtMTItMjUgMDM6NDFdIiwgImFkZCI6ICIxNDMuOTIuNDIuNjUiLCAicG9ydCI6ICIyOTAyIiwgImlkIjogIjY0MGMxMDc3LWQxMGItNDIyNS1hOWZiLWQzZTljM2NlN2EwMCIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiaHR0cCIsICJob3N0IjogIndybWVsbXd4bGYuZ2t0ZXZscnF6bndxcW96eS5mYWJwZnM2Nmdpem1ub2poY3ZxeHdsLmt5dHJjZnpxbGE4N2d2Z3ZzNmM3a2pucnVidWguY2MiLCAicGF0aCI6ICIvIiwgInRscyI6ICIiLCAic25pIjogIiIsICJhbHBuIjogIiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[5189][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMTkuMjExLjIyMiIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZmZmZmZmZmYtZmZmZi1mZmZmLWZmZmYtZmZmZmZmZmZmZmZmIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi92bWVzcyIsICJwb3J0IjogNDQzLCAicHMiOiAiWzU2OV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwgInNuaSI6ICJwMy5jaGlndWEudGsifQ==
+vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[1827][SG][0][VLESS][None][Outline_Vpn][2026-11-21][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMTkuMjE0LjIyMSIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZmZmZmZmZmYtZmZmZi1mZmZmLWZmZmYtZmZmZmZmZmZmZmZmIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi92bWVzcyIsICJwb3J0IjogNDQzLCAicHMiOiAiWzU3MF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwgInNuaSI6ICJwMy5jaGlndWEudGsifQ==
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11914][SG][0][VLESS][None][marambashi][2026-12-18][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjE1NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIxMzkuOTkuNjEuMTU0IiwgImlkIjogIjkzMmExZjBkLWY1Y2UtNDE4ZC04NTYwLWM4OGY1M2M1MzRiOSIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvdm1lc3MiLCAicG9ydCI6IDgwLCAicHMiOiAiWzk4MF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12512][SG][0][VLESS][None][free1_vpn][2026-12-20][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIiIsICJwY3MiOiAiIiwgInBvcnQiOiAiMTgwMDAiLCAicHMiOiAiWzI3NzddW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAic2N5IjogImF1dG8iLCAic25pIjogIiIsICJ0bHMiOiAiIiwgInR5cGUiOiAibm9uZSIsICJ2IjogIjIiLCAidmNuIjogIiJ9
+vless://Telegram-Parsashonam-2@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=p4r34m.hendevaneh.sbs&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=p4r34m.hendevaneh.sbs#[8514][SG][0][VLESS][None][Parsashonam][2026-05-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjUzIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJjZTM4NjhhNC1lMmNhLTRhNmYtODczMS1lN2U4OGQwOTg4ODYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogODAsICJwcyI6ICJbOTgyXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[6965][SG][0][VLESS][None][hopev2ray][2026-09-24][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMjIuMTcyLjE0NiIsICJhaWQiOiAwLCAiaG9zdCI6ICI4LjIyMi4xNzIuMTQ2IiwgImlkIjogIjhhM2QwM2JjLTliMzUtNDNiNC1kOTAxLWM4NTMxZjJiYmM2ZCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvcGFnZXMiLCAicG9ydCI6IDU0MzI3LCAicHMiOiAiWzU3Ml1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[5188][SG][0][VLESS][None][flyv2ray][2026-12-03][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTU5LjIyMy45NC4xNTYiLCAiYWlkIjogNjQsICJob3N0IjogIiIsICJpZCI6ICI1MzM3MjRhZC01OGVmLTQxNDctODhkYy05ZGE1MjNjMTVmYzQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL2FudGkxMy56aW5nZmFzdC52biIsICJwb3J0IjogODAsICJwcyI6ICJbMTIyMV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[6156][SG][0][VLESS][None][Outline_Vpn][2026-12-23][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTI5LjIyNi4xNTcuMjIwIiwgImFpZCI6ICIwIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJob3N0IjogIiIsICJpZCI6ICJkOTg2NWQ2My1kOTVjLTQ1NGItYmEwNy04ZTg4YjgzOGE4MDEiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICI1OTEyMSIsICJwcyI6ICJbMjMzNl1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJzY3kiOiAiYXV0byIsICJzbmkiOiAiIiwgInRscyI6ICIiLCAidHlwZSI6ICJodHRwIiwgInYiOiAiMiJ9
+vless://9206ae06-88ee-49b1-a558-531ade80fcaa@178.128.112.70:443?flow=xtls-rprx-vision&spx=/&pbk=-O8QFkqeMAc6TzQp6eY1s38my_8jhBd7HDHxNki6QlY&encryption=none&headerType=none&type=tcp&sni=www.amazon.com&fp=chrome&sid=7f7f&security=reality#[7712][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMTkuNTguNTgiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjkxNjQ2ZjlhLWI0ZTktNGFjYS1iZmUzLTg4OTJiM2U1OGZlNyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvcmF5IiwgInBvcnQiOiA0NDMsICJwcyI6ICJbNTY1XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?security=reality&amp;encryption=none&amp;pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=0123456789abcdef#[671][SG][0][VLESS][None][hopev2ray][2026-11-26][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMjIuMTU0LjExMCIsICJ2IjogMiwgInBzIjogIlsyNTgwXVtTR11bMF1bVk1FU1NdW05vbmVdW3lhbmV5XzAxXVsyMDI0LTAzLTAzXVsyMDI2LTEyLTI1IDAzOjQxXSIsICJwb3J0IjogIjU3MDM1IiwgImlkIjogIjI1ZmZkODkyLTBlYmYtNGUyOS05OGM1LWRmYmE4OGZkNzE0YyIsICJhaWQiOiAiMCIsICJzY3kiOiAiYXV0byIsICJuZXQiOiAidGNwIiwgInR5cGUiOiAiIiwgInRscyI6ICIifQ==
+vless://Telegram-Parsashonam-11@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;encryption=none&amp;extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;insecure=0&amp;host=p4r34m.hendevaneh.sbs&amp;type=xhttp&amp;allowInsecure=0&amp;sni=p4r34m.hendevaneh.sbs#[8498][SG][0][VLESS][None][Parsashonam][2026-06-04][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQ5Ljg4LjIzLjIwMiIsICJhaWQiOiAiMCIsICJhbHBuIjogIiIsICJmcCI6ICIiLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjhjOGRjM2QtMGQzNy00NmIwLThiMzQtYTcyMzI4ODJmY2ZlIiwgImluc2VjdXJlIjogIjAiLCAibmV0IjogInRjcCIsICJwYXRoIjogIi8iLCAicG9ydCI6ICIxODAwMCIsICJwcyI6ICJbMjc4MV1bU0ddWzBdW1ZNRVNTXVtOb25lXVt2MnJheTFfbmddWzIwMjYtMTItMTZdWzIwMjYtMTItMjUgMDM6NDFdIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogIm5vbmUiLCAidiI6ICIyIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[5183][SG][0][VLESS][None][rxv2ray][2026-12-05][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQzLjE5OC4yMTkuMTgyIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJlOWM0Y2U1Mi05YTc4LTQzODEtYjZmOC0yMzM1MGJjNGQ2MDYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3YycmF5IiwgInBvcnQiOiA4MCwgInBzIjogIlsxMDg0XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@cnam2.avngshop.ir:443?mode=auto&path=/assets/cdn/b8Rt5nWe1Zh6/stream&security=tls&alpn=h3,h2&encryption=mlkem768x25519plus.random.0rtt.LZtVxZRxUiEPkbQ5tXJTVUYUABQka-CWjjusyxohnPJTbuscsIQ9IVcpW6IDnvGi5YUa6Hwabydb1zSkK0O8WHGoBhOnJ8oA-CsB3OVztTEb8vOniGB2VjUVcJTK34mlIjQUUhARwlRH8xYP8vqNQ3TL53unFPhqQWSOIoG08nyZS9YKdaEkLAR2ipRohqogpGc9QfTM3QtQM2GePaKDo1EGxJJqMERK-1HPxYR23TxIMgskkfZO1-TGWoEP90fJS0COZ_Owo9i0nmJtdJB62lKbAdg-kaIn_2KLzbg5-hIGaSg6SAKlVYRmfCcbPQZFJGCzj5Ee20a7hmO6TvwgSFour5lU8nJKxfeOI9OTc2yxRHwDPrBEHaJPi1ZeUra9ucKU3Qi6uQqSpkqoxdWIphln1RNmaIeX3xSfhZyvWLVFCXXEeBsNeqEl2now-koCJeGTrWYdVnUhfQXDBhISyhoU1MCZBVQMsdk16WleeDynZWgZQ0gx2Jk2ADHM1jK_cQK-dndqdzsCIrcWI3EOD-ymBsoxNSrJ9AFK7nxqqKoUAjOVyQMlJ4x3yzR6B-QjHapbM6Y8KuuuaLvPBAuR6lxj7Ooj6aVqfgGXiWKyYSMmoqEb9UFOeVq0IfBCe5gh2_S2XxCMZvlojTertLqO0KMX8_wxonwf3Lpbp1A87eoTWzJVjJlV_CZ4YKdl8LRiUcZY23RGHFgjsiCBiNSp_8KhNDhNuAmCxHa5aiYpiTCzNZonLFJf-AMM1QMfZVGbcfcAkNwBdwhBlnerltOcesWHlVdnPDK3AtpVxlGs-8hT_NhAIeB49Wii7AiFrKBKNAis1jbCwKC5maJequN8DtUqBUBmhls1uYmkJse8nRgmhLaYSnqoj6hShlUR0lskK3TErMs7_FSUWNPOodei5cotNkFt-zmEHbKNbKJ_LNQ3sgxChQVNNBO-97JmduNaWwyFGEcpwDIot1iPhDYMIyQaCLSZ_eRZNUK75sORNcI5aKFIcXXONhCVh7df3ZVJbXHAY6Z0B6uV5FjFquceSGycyoVdknAsCbp5bGSz5UBVd2SUmaZ0OpcrXXRe4xA6DKp-gOO1A6FK7OdA3zgGsVVsc_QPp6JPWvF0UhO8X0AhKAh-CoG5lmxa3lIPIZVWMyNABZM-FIareAU19kh9nmtlieFcY_ABgTuHeiE8g9uXGbBJ4uekE8kb95WJVyFVISc2bpObc-w9TeisJgwHtQQYVCFdVqFUKcXDEDkyRTxD5fCAsrJ1AIQRDHJ9KRCC3_Ed2uk7CAGezHIClLcH0Wcazzl5kMRQ0onPVSxtMrqLuhZD8ZYdRnJTmFYVMcUc6IpQK4wfGtOO45EwPGZQOOMIAJ2JKRIJW-VODjdlthYKGIN-REGdvFunPEnL-CMD0RC7hZKyFLxLSmhFB0Q6hzVosbtwPPQWcBHETaMgywJ7FbOUaXV3rVqoiSu_BVhEY6GTPmIesvYkILkWOMB7U8bAiliMomYr5OAPfYvPIuiC47iLi5wJxGCqT_JbMsksKJoDufbrgZaseArnOS2ttXczgvWVrYjMj7-wZfgxPXU&fm={"tcp":[{"type":"fragment","settings":{"packets":"1","lengths":["20-29"],"delays":["1-5"],"length":"20-29","delay":"1-5"}}],"udp":[{"type":"noise","settings":{"noise":[{"type":"str","packet":"10","delay":"1","randRange":"0-255"}]}}]}&extra={"scMaxEachPostBytes":"2000000","scMinPostsIntervalMs":"10","xPaddingBytes":"40-400","xPaddingObfsMode":true,"xPaddingKey":"stream","xPaddingPlacement":"queryInHeader","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"cMaxReuseTimes":"16-64","maxConnections":"16","hMaxRequestTimes":"100-400","hMaxReusableSecs":"60-120"}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=decdn1.gymyoga.ir#[674][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTAzLjI1NC4xNTIuODIiLCAiYWlkIjogNjQsICJob3N0IjogInd3dy40Nzg3NjIwMi54eXoiLCAiaWQiOiAiNDE4MDQ4YWYtYTI5My00Yjk5LTliMGMtOThjYTM1ODBkZDI0IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9wYXRoLzE5MTAxOTA3MjkyNyIsICJwb3J0IjogMzAwMTAsICJwcyI6ICJbNjQ5XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&encryption=none&pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=5.223.74.174&sid=36151c48e28cfb65#[1696][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTE4LjEwNy40Ni4xNzMiLCAiYWlkIjogNjQsICJob3N0IjogIiIsICJpZCI6ICI0MTgwNDhhZi1hMjkzLTRiOTktOWIwYy05OGNhMzU4MGRkMjQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3BhdGgvMDgwNzEyMzQyMzEwIiwgInBvcnQiOiA0NDMsICJwcyI6ICJbOTE3XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[5184][SG][0][VLESS][None][rxv2ray][2026-12-21][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMjAyLjc5LjE3Mi41MyIsICJhaWQiOiA2NCwgImhvc3QiOiAiIiwgImlkIjogIjMwMjE2MjA2LTE0YjctNDBlNy05OTVkLTYxYzEyMTliYTU4NCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvcGF0aC8yMjAxMjgwNzExMDAiLCAicG9ydCI6IDQ0MywgInBzIjogIlsxNzEyXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://66d4ea4d-e5dd-4c5f-aae3-ff6af5180656@cnam2.avngshop.ir:443?mode=auto&path=/assets/cdn/b8Rt5nWe1Zh6/stream&security=tls&alpn=h3,h2&encryption=mlkem768x25519plus.random.0rtt.LZtVxZRxUiEPkbQ5tXJTVUYUABQka-CWjjusyxohnPJTbuscsIQ9IVcpW6IDnvGi5YUa6Hwabydb1zSkK0O8WHGoBhOnJ8oA-CsB3OVztTEb8vOniGB2VjUVcJTK34mlIjQUUhARwlRH8xYP8vqNQ3TL53unFPhqQWSOIoG08nyZS9YKdaEkLAR2ipRohqogpGc9QfTM3QtQM2GePaKDo1EGxJJqMERK-1HPxYR23TxIMgskkfZO1-TGWoEP90fJS0COZ_Owo9i0nmJtdJB62lKbAdg-kaIn_2KLzbg5-hIGaSg6SAKlVYRmfCcbPQZFJGCzj5Ee20a7hmO6TvwgSFour5lU8nJKxfeOI9OTc2yxRHwDPrBEHaJPi1ZeUra9ucKU3Qi6uQqSpkqoxdWIphln1RNmaIeX3xSfhZyvWLVFCXXEeBsNeqEl2now-koCJeGTrWYdVnUhfQXDBhISyhoU1MCZBVQMsdk16WleeDynZWgZQ0gx2Jk2ADHM1jK_cQK-dndqdzsCIrcWI3EOD-ymBsoxNSrJ9AFK7nxqqKoUAjOVyQMlJ4x3yzR6B-QjHapbM6Y8KuuuaLvPBAuR6lxj7Ooj6aVqfgGXiWKyYSMmoqEb9UFOeVq0IfBCe5gh2_S2XxCMZvlojTertLqO0KMX8_wxonwf3Lpbp1A87eoTWzJVjJlV_CZ4YKdl8LRiUcZY23RGHFgjsiCBiNSp_8KhNDhNuAmCxHa5aiYpiTCzNZonLFJf-AMM1QMfZVGbcfcAkNwBdwhBlnerltOcesWHlVdnPDK3AtpVxlGs-8hT_NhAIeB49Wii7AiFrKBKNAis1jbCwKC5maJequN8DtUqBUBmhls1uYmkJse8nRgmhLaYSnqoj6hShlUR0lskK3TErMs7_FSUWNPOodei5cotNkFt-zmEHbKNbKJ_LNQ3sgxChQVNNBO-97JmduNaWwyFGEcpwDIot1iPhDYMIyQaCLSZ_eRZNUK75sORNcI5aKFIcXXONhCVh7df3ZVJbXHAY6Z0B6uV5FjFquceSGycyoVdknAsCbp5bGSz5UBVd2SUmaZ0OpcrXXRe4xA6DKp-gOO1A6FK7OdA3zgGsVVsc_QPp6JPWvF0UhO8X0AhKAh-CoG5lmxa3lIPIZVWMyNABZM-FIareAU19kh9nmtlieFcY_ABgTuHeiE8g9uXGbBJ4uekE8kb95WJVyFVISc2bpObc-w9TeisJgwHtQQYVCFdVqFUKcXDEDkyRTxD5fCAsrJ1AIQRDHJ9KRCC3_Ed2uk7CAGezHIClLcH0Wcazzl5kMRQ0onPVSxtMrqLuhZD8ZYdRnJTmFYVMcUc6IpQK4wfGtOO45EwPGZQOOMIAJ2JKRIJW-VODjdlthYKGIN-REGdvFunPEnL-CMD0RC7hZKyFLxLSmhFB0Q6hzVosbtwPPQWcBHETaMgywJ7FbOUaXV3rVqoiSu_BVhEY6GTPmIesvYkILkWOMB7U8bAiliMomYr5OAPfYvPIuiC47iLi5wJxGCqT_JbMsksKJoDufbrgZaseArnOS2ttXczgvWVrYjMj7-wZfgxPXU&fm={"tcp":[{"type":"fragment","settings":{"packets":"1","lengths":["20-29"],"delays":["1-5"],"length":"20-29","delay":"1-5"}}],"udp":[{"type":"noise","settings":{"noise":[{"type":"str","packet":"10","delay":"1","randRange":"0-255"}]}}]}&extra={"scMaxEachPostBytes":"2000000","scMinPostsIntervalMs":"10","xPaddingBytes":"40-400","xPaddingObfsMode":true,"xPaddingKey":"stream","xPaddingPlacement":"queryInHeader","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"cMaxReuseTimes":"16-64","maxConnections":"16","hMaxRequestTimes":"100-400","hMaxReusableSecs":"60-120"}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=decdn3.gymyoga.ir#[6132][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTI5LjE1MC40NC42NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZGEyNTdlNzMtZjAyYi00NWFiLTk5MTYtN2JhZjE1NGM0N2EzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9qaG5kc21sYW5qMTEyMjMiLCAicG9ydCI6IDQ2MDc1LCAicHMiOiAiWzkzMl1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&amp;encryption=none&amp;pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&amp;headerType=none&amp;fp=chrome&amp;spx=%2F&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=5.223.74.174&amp;sid=36151c48e28cfb65#[1695][SG][0][VLESS][None][daredevill_404][2026-09-27][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTU5LjIyMy4zMi4yMzAiLCAiYWlkIjogNCwgImhvc3QiOiAiIiwgImlkIjogImQwMTk0ODRjLTIxODEtNGQ0YS1hMGZiLTMwMmE1NTM1MTE1NiIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvY2N0djEzL2hkLm0zdTgiLCAicG9ydCI6IDgwODAsICJwcyI6ICJbMTIyMF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@103.172.116.191:10203?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.apple.com&pbk=mjWmmSvs0D3V3130FT7MVbRs94pPuWXR7ffaQ_3A4kU&sid=f96b3b17a0f5b1fe#[11110][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTUuMjM1LjIwMi4xOTYiLCAiYWlkIjogMCwgImhvc3QiOiAiMTUuMjM1LjIwMi4xOTYiLCAiaWQiOiAiNjZmN2FmMTYtOWQyMC00ZGYyLTk4NDktMGY2NWE4YmI1NTI3IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDgwLCAicHMiOiAiWzExMjhdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#[6969][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTM5LjE4MC4yMTEuMTUyIiwgImFpZCI6IDAsICJob3N0IjogIm0uem9vbS51cyIsICJpZCI6ICIwZDRmNjQ3Yi0wZDk2LTQ4MjAtOWRlOC0wMTg2MTU2MTg1ZGQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL0RpYWxvZyBab29tIiwgInBvcnQiOiAxODA2MywgInBzIjogIls5NzZdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&encryption=none&pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=5.223.74.174&sid=36151c48e28cfb65#[1697][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTM0LjEyMi4xODQuODgiLCAiYWlkIjogNjQsICJob3N0IjogInd3dy4xMzE0NjE2NS54eXoiLCAiaWQiOiAiNDE4MDQ4YWYtYTI5My00Yjk5LTliMGMtOThjYTM1ODBkZDI0IiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9wYXRoLzE5MTAxOTA3MjkyNyIsICJwb3J0IjogNDg4ODUsICJwcyI6ICJbOTQ3XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICJ0bHMiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://ced11579-ba57-4aed-95c2-02a9ea9f0991@ip.babyvideos.ir:443?mode=auto&path=/static/v3/media/Hs8nWc2yRb5Z/?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM&security=tls&alpn=h2,http/1.1&encryption=mlkem768x25519plus.random.0rtt.J1p0Rreu_Lqz33eMEUWTPus29WfHlix-gBCEVBdIU1t6WZg5hkVamXenm5IMO3G4JFur1PJbGiUTPGRKGVxbrIQjyUmDO1GCupGuGOUcMcTC3yDBYGAlnLRTWNUZ3-MvZeMbPLl21cBbYDe587F8oyUQrlEbrgxdFIU__CBWxzeDsaRKLAg9jBbF3be6EDFxLQq4OMlTSks4pttq9bxmGWO6MIKx7GWYsKWvSFVhSpnFLUCEVpEg_joTKwNNq1o1Nvdx-hQh7UG8oRCq59x-VtKlFlA1c7efUwdA2asHjYysoDAIPWJQDwPP1XYOg9I9fnhpoDbPpslzxguW4zQhJFieFHAACDC4f4QBsoRCGclL16F8GEOlkDrEDEqk9TowYJlpUHp8bjh0a-Ft9GJE-ENplKCnBKwPn0G223FlffwAjrFfb6iw96ZkR0DBzjFnOYF0EUUUsOxlJxSLAtS7VuXC6PFKqgNaAmVeOrsvvWdj-igiswKtTJwma-sY8rCTluy0tAhob2LO5CG6FyVL48CSEuwViIHLAkk5oFTN4ivPLIiY7dWGvLy0_Lp7RVKxa4AsLpq7HeyTlXsiTdtTMGd8GOVcUKMLH1I0dcFlq_clMcJi4VzI8ZBiJ9eDwUI9nhQByDpZPGhL_FDHhRWAoSPFA0lwEwoC8BZl0dkUx0wH_0XAUYZBBsF-SNlDWsjBJthGpmNWhmCLGoRUKBU3G4wsQzQMb2GesJLNZXE6_Nmk9gZJe0gMGLK_S1R4c7yHSSowoCrEfioNURDNzKAWA4MkXAeE3ZKsaWEOPtQ_kKwue6PDDiS3sDEJyxqlMRAasuaO9jy7tOY8wgSujDSLdPmQcmYeJ7hA6CEHQweCq4V6QFu_bqWb-NRu5gKdWrsduYmP9ePBIKxhY_cfvHWDJISdCKgUjuVBDISR4LhkbmctDLsXxLiEZrFb1aqdWmsl5BW9LkNMpxNrbUZ1QzdsAqBIRQBep5sC9EWXarAL8ppcxSg90CO5T5eOqOGyzRI1p-uoa6e5Lao33nAnJwoH9dZx7ddAHGUif0S_24Mih5OQY8cxULTKORINe1iG4yZF88Q4rpJ-JWYdlxAb31Bmx_uk3HJ1NkiajaW6CqWvWTdLswoaCTvIyngTo2InPBlThze9wud6wpKlOXQFzTQ3IfVPOhHB5RUzqjeGWAhg4EW5m6Ja4rSK4pfDoMxO6AAY_lJatdqxRSSoCAZGMpRhqjPN7pJl4IREINQbAONtVfPPDRtgPoO690p2qOJANwFwvBiz7usc8yqmgyphLfKJwZdVyxfP7qpoNOPHGTwDjBGvsetxjHawCuM_H7w24xhvecckfyhuD0iRRxNMBuI5inzKkEkgR6slzHhFLMzJKAt9ApQ5ZYVn8qIkRYFCxQVXi9w5-7A8RbKkwqAMGbccK6SNMBUkvigT0gGQspK89vh8W6uT6zQX5Aqz4PdIh4nBRTaPbew76uFTWqMUkUNMsRXCBZDLAsSTxwRdf1h63plxv0yFHzlmg9QpCJGV2Xe14oFi_ZDyHx1Mjb63eUBiX2S5WbgMdmdIODAL3U5Ytgs&extra={"scMaxEachPostBytes":"1000000","scMinPostsIntervalMs":"30","xPaddingBytes":"30-520","xPaddingObfsMode":true,"xPaddingKey":"v2","xPaddingPlacement":"query","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"cMaxReuseTimes":"64-128","maxConnections":"4","hMaxRequestTimes":"600-900","hMaxReusableSecs":"1800-3000"}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=cdnnl.babyvideos.ir#[10633][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMTQuMzMuMTU4IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJjYjgxZTZhYi0xZDgzLTRhYzEtZjBhZC1hZTVjMmE3YzI5ZWYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogODAsICJwcyI6ICJbNTU2XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&amp;encryption=none&amp;pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=f85930b7b7fd1b57#[8044][SG][0][VLESS][None][VmessProtocol][2026-12-16][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTc0LjEzOC4yNS4xODciLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImE1YzgwNGFhLThhNGQtNGZkMi05N2ExLTRmMGNjMTM4NDk1MyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvaGthYTAiLCAicG9ydCI6IDg4ODAsICJwcyI6ICJbMTU0OF1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://efd11a89-7506-44ce-95b6-6654859f155b@172.237.88.103:443?security=reality&amp;encryption=none&amp;pbk=EeLAX-BAjzSdRes-zpUFzVOYsBedmP8lUOHhXXJFXyI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=zoom.us&amp;sid=5a42dbd7e26a0415#[12355][SG][0][VLESS][None][Outline_Vpn][2026-11-01][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTI5LjE1MC40NC42NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZGEyNTdlNzMtZjAyYi00NWFiLTk5MTYtN2JhZjE1NGM0N2EzIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9qaG5kc21sYW5qMTEyMjMiLCAicG9ydCI6IDQ2MDc1LCAicHMiOiAiWzkzM11bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?security=reality&encryption=none&pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=0123456789abcdef#[672][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTQ2LjE5MC44Mi4yNDEiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogImVlNzZjZWNmLTEyMTktNDJiZS1hZTNmLTZiODA3N2U0Y2FjYyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvIiwgInBvcnQiOiA0NDMsICJwcyI6ICJbMTA4OV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[6155][SG][0][VLESS][None][v2rayNG_Matsuri][2026-12-23][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMTkuMTIwLjE2OCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZmZmZmZmZmYtZmZmZi1mZmZmLWZmZmYtZmZmZmZmZmZmZmZmIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi92bWVzcyIsICJwb3J0IjogNDQzLCAicHMiOiAiWzU2Nl1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiBmYWxzZSwgInNuaSI6ICJwMy5jaGlndWEudGsifQ==
+vless://991519c1-3680-49b7-bb9f-9029a7a39067@c2.s-sub.org:8443?path=%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=backup.f-sub.cfd&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=backup.f-sub.cfd#[8011][SG][0][VLESS][None][FalconPolV2rayNG][2026-02-15][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTI5LjE1MC40NC42NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIxMjkuMTUwLjQ0LjY0IiwgImlkIjogImRhMjU3ZTczLWYwMmItNDVhYi05OTE2LTdiYWYxNTRjNDdhMyIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvamhuZHNtbGFuajExMjIzIiwgInBvcnQiOiA0NjA3NSwgInBzIjogIls5MzRdW1NHXVswXVtWTUVTU11bTm9uZV1bTm9uZV1bVW5rbm93bl1bVW5rbm93bl0iLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAic2VjdXJpdHkiOiAiYXV0byIsICJza2lwLWNlcnQtdmVyaWZ5IjogdHJ1ZSwgInNuaSI6ICIifQ==
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11916][SG][0][VLESS][None][marambashi][2026-12-17][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMjIuMjIyLjY0IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI3ZTdmODM5OC1iZDM5LTQ5ZDgtOWNlNi1lNDhmZmVmNDYzZGQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLzJUb2tHRTlBLyIsICJwb3J0IjogODAsICJwcyI6ICJbNTczXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12515][SG][0][VLESS][None][proxy_mtm][2026-12-20][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMjIuMTM4LjE2NCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiN2U3ZjgzOTgtYmQzOS00OWQ4LTljZTYtZTQ4ZmZlZjQ2M2RkIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8yVG9rR0U5QS8iLCAicG9ydCI6IDgwLCAicHMiOiAiWzU3MV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[5185][SG][0][VLESS][None][marambashi][2026-12-17][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTgwLjIxNS4xMzAuMTIzIiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICJjNTQxNGZlMC0wMThiLTQ3M2EtYWEzYi1mMjEwZjJiYTQyZjUiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogNDY0NTIsICJwcyI6ICJbMTU1Nl1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12518][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiOC4yMTkuMTIzLjM1IiwgImFpZCI6IDAsICJob3N0IjogIiIsICJpZCI6ICI3ZTdmODM5OC1iZDM5LTQ5ZDgtOWNlNi1lNDhmZmVmNDYzZGQiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLzJUb2tHRTlBLyIsICJwb3J0IjogODAsICJwcyI6ICJbNTY3XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://904704c1-b571-47e5-e57f-a3b97017f4b9@134.209.96.223:443?encryption=none&amp;security=tls&amp;sni=nvida.vlessvmessxray.click&amp;type=ws&amp;host=nvida.vlessvmessxray.click&amp;path=%2F#[7642][SG][0][VLESS][None][xrayproxy][2023-05-29][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTM5Ljk5LjYxLjUzIiwgImFpZCI6IDAsICJob3N0IjogIjEzOS45OS42MS41MyIsICJpZCI6ICJjZTM4NjhhNC1lMmNhLTRhNmYtODczMS1lN2U4OGQwOTg4ODYiLCAibmV0IjogIndzIiwgInBhdGgiOiAiLyIsICJwb3J0IjogODAsICJwcyI6ICJbOTgzXVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[5192][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMTA5LjEyMy4yMzcuNDEiLCAiYWlkIjogMCwgImhvc3QiOiAiIiwgImlkIjogIjAzYTc3MzYwLTgwOGQtMTFlZC1iNzM2LTIwNWM2ZDVmNWQ3OCIsICJuZXQiOiAid3MiLCAicGF0aCI6ICIvZmFzdHNzaCIsICJwb3J0IjogODAsICJwcyI6ICJbOTE1XVtTR11bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11912][SG][0][VLESS][None][v2ray1_ng][2026-12-17][2026-12-28 03:42]
 
-vmess://eyJhZGQiOiAiMjAyLjc5LjE3MS4xNTciLCAiYWlkIjogNjQsICJob3N0IjogIiIsICJpZCI6ICJmYjM1ODNhMy03NzE3LTRmZTUtOTE0Ni0zMzAxODYxZjlmNDEiLCAibmV0IjogIndzIiwgInBhdGgiOiAiL3BhdGgvMjQzNTM1MzIyOTA2IiwgInBvcnQiOiA0NDMsICJwcyI6ICJbMTcxMV1bU0ddWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAidGxzIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443/?type=tcp&security=tls&sni=43.156.36.253&allowInsecure=1&fp=chrome#[577][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12431][SG][0][VLESS][None][ConfigsHUB][2026-12-25][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#[557][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://259253f0-1c3e-42e3-a12e-2badd0a1f5bb@142.91.101.39:627?encryption=none&amp;type=ws&amp;security=tls&amp;sni=3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev&amp;fp=chrome&amp;host=3t1yvbyla-rj740g.28m7r63dttya6gazmhoo.workers.dev&amp;path=%2F@Marisa_kristi#[1532][SG][0][VLESS][None][DeamNet_Proxy][2026-12-21][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#[562][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11785][SG][0][VLESS][None][v2ray1_ng][2026-12-17][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#[559][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?security=reality&encryption=none&pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=0123456789abcdef#[641][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#[560][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12428][SG][0][VLESS][None][v2ray1_ng][2026-12-20][2026-12-25 03:41]
+trojan://sshs8_6481354771@86.38.247.109:2087?security=tls&sni=ul-singapore1.09vpn.com&fp=&type=tcp#[992][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[5980][SG][0][VLESS][None][v2rayNG_Matsuri][2026-12-23][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#[558][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://76fbf097-5e11-4d39-9cb5-838960308c98@specialforces.asia:2096?encryption=none&security=tls&sni=microsoft.com&fp=chrome&alpn=h2&vcn=specialforces.asia&type=ws&path=/#[6460][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://mitivpn@27.50.48.49:443?path=/index.html/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#[952][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[5982][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://FLpONjB2Lb@139.162.45.139:443?security=tls#[328][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[5983][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#[561][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12435][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#[563][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[4818][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[578][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&encryption=none&pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=5.223.74.174&sid=36151c48e28cfb65#[1643][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://0c6a3341e8d5ab17@103.172.116.196:3389?security=tls#[86][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://690ad3be-991b-4a2c-b351-42dd06789d03@162.128.71.118:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=3ZKNZEktRaPxt-XoWmx68EGsFwglnICVkvIl96973iA&security=reality&sid=4014ce9b0d82ad9d&sni=www.bing.com&type=tcp#[6037][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[579][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
-vless://991519c1-3680-49b7-bb9f-9029a7a39067@c2.s-sub.org:8443?path=%2F&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=0&amp;host=backup.f-sub.cfd&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=backup.f-sub.cfd#[7894][SG][0][VLESS][None][FalconPolV2rayNG][2026-02-15][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[4811][SG][0][VLESS][None][rxv2ray][2026-12-05][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[4820][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[4815][SG][0][VLESS][None][flyv2ray][2026-12-04][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12429][SG][0][VLESS][None][flyv2ray][2026-12-20][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12430][SG][0][VLESS][None][proxy_mtm][2026-12-20][2026-12-25 03:41]
-
-vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11789][SG][0][VLESS][None][marambashi][2026-12-17][2026-12-25 03:41]
-
-vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11788][SG][0][VLESS][None][marambashi][2026-12-17][2026-12-25 03:41]
-
-vless://Telegram-Parsashonam-11@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;encryption=none&amp;extra=%7B%22scMaxEachPostBytes%22%3A%221000000%22%2C%22xPaddingBytes%22%3A%22100-1000%22%7D&amp;insecure=0&amp;host=p4r34m.hendevaneh.sbs&amp;type=xhttp&amp;allowInsecure=0&amp;sni=p4r34m.hendevaneh.sbs#[8334][SG][0][VLESS][None][Parsashonam][2026-06-04][2026-12-25 03:41]
-
-vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[6799][SG][0][VLESS][None][hopev2ray][2026-09-24][2026-12-25 03:41]
-
-vless://0dfd64b9-3592-40dd-a73a-194a5686cdc2@cnam2.avngshop.ir:443?mode=auto&path=/assets/cdn/b8Rt5nWe1Zh6/stream&security=tls&alpn=h3,h2&encryption=mlkem768x25519plus.random.0rtt.LZtVxZRxUiEPkbQ5tXJTVUYUABQka-CWjjusyxohnPJTbuscsIQ9IVcpW6IDnvGi5YUa6Hwabydb1zSkK0O8WHGoBhOnJ8oA-CsB3OVztTEb8vOniGB2VjUVcJTK34mlIjQUUhARwlRH8xYP8vqNQ3TL53unFPhqQWSOIoG08nyZS9YKdaEkLAR2ipRohqogpGc9QfTM3QtQM2GePaKDo1EGxJJqMERK-1HPxYR23TxIMgskkfZO1-TGWoEP90fJS0COZ_Owo9i0nmJtdJB62lKbAdg-kaIn_2KLzbg5-hIGaSg6SAKlVYRmfCcbPQZFJGCzj5Ee20a7hmO6TvwgSFour5lU8nJKxfeOI9OTc2yxRHwDPrBEHaJPi1ZeUra9ucKU3Qi6uQqSpkqoxdWIphln1RNmaIeX3xSfhZyvWLVFCXXEeBsNeqEl2now-koCJeGTrWYdVnUhfQXDBhISyhoU1MCZBVQMsdk16WleeDynZWgZQ0gx2Jk2ADHM1jK_cQK-dndqdzsCIrcWI3EOD-ymBsoxNSrJ9AFK7nxqqKoUAjOVyQMlJ4x3yzR6B-QjHapbM6Y8KuuuaLvPBAuR6lxj7Ooj6aVqfgGXiWKyYSMmoqEb9UFOeVq0IfBCe5gh2_S2XxCMZvlojTertLqO0KMX8_wxonwf3Lpbp1A87eoTWzJVjJlV_CZ4YKdl8LRiUcZY23RGHFgjsiCBiNSp_8KhNDhNuAmCxHa5aiYpiTCzNZonLFJf-AMM1QMfZVGbcfcAkNwBdwhBlnerltOcesWHlVdnPDK3AtpVxlGs-8hT_NhAIeB49Wii7AiFrKBKNAis1jbCwKC5maJequN8DtUqBUBmhls1uYmkJse8nRgmhLaYSnqoj6hShlUR0lskK3TErMs7_FSUWNPOodei5cotNkFt-zmEHbKNbKJ_LNQ3sgxChQVNNBO-97JmduNaWwyFGEcpwDIot1iPhDYMIyQaCLSZ_eRZNUK75sORNcI5aKFIcXXONhCVh7df3ZVJbXHAY6Z0B6uV5FjFquceSGycyoVdknAsCbp5bGSz5UBVd2SUmaZ0OpcrXXRe4xA6DKp-gOO1A6FK7OdA3zgGsVVsc_QPp6JPWvF0UhO8X0AhKAh-CoG5lmxa3lIPIZVWMyNABZM-FIareAU19kh9nmtlieFcY_ABgTuHeiE8g9uXGbBJ4uekE8kb95WJVyFVISc2bpObc-w9TeisJgwHtQQYVCFdVqFUKcXDEDkyRTxD5fCAsrJ1AIQRDHJ9KRCC3_Ed2uk7CAGezHIClLcH0Wcazzl5kMRQ0onPVSxtMrqLuhZD8ZYdRnJTmFYVMcUc6IpQK4wfGtOO45EwPGZQOOMIAJ2JKRIJW-VODjdlthYKGIN-REGdvFunPEnL-CMD0RC7hZKyFLxLSmhFB0Q6hzVosbtwPPQWcBHETaMgywJ7FbOUaXV3rVqoiSu_BVhEY6GTPmIesvYkILkWOMB7U8bAiliMomYr5OAPfYvPIuiC47iLi5wJxGCqT_JbMsksKJoDufbrgZaseArnOS2ttXczgvWVrYjMj7-wZfgxPXU&fm={"tcp":[{"type":"fragment","settings":{"packets":"1","lengths":["20-29"],"delays":["1-5"],"length":"20-29","delay":"1-5"}}],"udp":[{"type":"noise","settings":{"noise":[{"type":"str","packet":"10","delay":"1","randRange":"0-255"}]}}]}&extra={"scMaxEachPostBytes":"2000000","scMinPostsIntervalMs":"10","xPaddingBytes":"40-400","xPaddingObfsMode":true,"xPaddingKey":"stream","xPaddingPlacement":"queryInHeader","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"cMaxReuseTimes":"16-64","maxConnections":"16","hMaxRequestTimes":"100-400","hMaxReusableSecs":"60-120"}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=decdn3.gymyoga.ir#[645][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&encryption=none&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=b2efed6d157e7bb0#[10259][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.81:8443?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=adfstat.yandex.ru&type=tcp&encryption=none#[4822][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://Telegram-Parsashonam@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=Parsashonam.atlasq.ir&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=Parsashonam.atlasq.ir#[8367][SG][0][VLESS][None][Parsashonam][2026-05-26][2026-12-25 03:41]
-
-vless://024cf4e8-fa64-44ea-b22f-c28437120563@43.174.247.63:443?path=%2F51544%2Fws&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.HgOBFNZBsI-IbLuV7IeOJbMRNb9CodLXi3YDHVWPWQU&amp;insecure=0&amp;host=ded1ws.samcdn.shop&amp;fp=firefox&amp;type=ws&amp;allowInsecure=0&amp;sni=msydjt.com#[162][SG][0][VLESS][None][shh_proxy][2026-10-29][2026-12-25 03:41]
-
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&amp;encryption=none&amp;pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;sni=www.cloudflare.com&amp;sid=a51c3ccb2320024a#[5981][SG][0][VLESS][None][Outline_Vpn][2026-12-23][2026-12-25 03:41]
-
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[5985][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21004?fp=chrome&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&security=reality&sid=4e0418d648f86141&sni=www.cloudflare.com&type=tcp#[5986][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[4821][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&encryption=none&pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&headerType=none&fp=chrome&spx=/&type=tcp&flow=xtls-rprx-vision&sni=5.223.74.174&sid=36151c48e28cfb65#[1642][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[4819][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&amp;encryption=none&amp;pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=e148f71a25c7f167#[1655][SG][0][VLESS][None][marambashi][2026-12-12][2026-12-25 03:41]
-
-vless://dbf3f074-3b18-43f3-b82a-debd8c879c69@103.172.116.191:10203?encryption=none&flow=xtls-rprx-vision&type=tcp&headerType=none&security=reality&fp=chrome&sni=www.apple.com&pbk=mjWmmSvs0D3V3130FT7MVbRs94pPuWXR7ffaQ_3A4kU&sid=f96b3b17a0f5b1fe#[10954][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://904704c1-b571-47e5-e57f-a3b97017f4b9@134.209.96.223:443?encryption=none&amp;security=tls&amp;sni=nvida.vlessvmessxray.click&amp;type=ws&amp;host=nvida.vlessvmessxray.click&amp;path=%2F#[7481][SG][0][VLESS][None][xrayproxy][2023-05-29][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12434][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11786][SG][0][VLESS][None][VmessProtocol][2026-12-17][2026-12-25 03:41]
-
-vless://2dacc738-5720-4824-b8bc-e3db57596ba7@178.94.25.73:10443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[1787][SG][0][VLESS][None][Outline_Vpn][2026-11-21][2026-12-25 03:41]
-
-vless://08e8f802-15b1-4874-8ed5-724a869a359e@163.128.99.186:443?security=reality&encryption=none&pbk=PoU5h5MDdFiwPAjLSl0CkT4IKS_-UzfiAajXTerGv00&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=52cec7b7cc6880ad#[482][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://29fa207c-e157-4aac-b0fb-1eda28031788@66.90.116.78:443?security=reality&amp;encryption=none&amp;pbk=2dvgcrQcd_fUuwvazFFZDi-MfTApR90cxoWlNooJl3I&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=firefox&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=e148f71a25c7f167#[1654][SG][0][VLESS][None][marambashi][2026-12-11][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12433][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[4813][SG][0][VLESS][None][marambashi][2026-12-17][2026-12-25 03:41]
-
-vless://2d1ad594-80a4-4bfb-87a6-038e39701f51@146.235.16.130:19825?encryption=none&flow=xtls-rprx-vision&fp=&pbk=GvvkY8xYb9QjvwvzYq_uNC4tOGd0DCxRnz6770-xgkI&security=reality&sid=6ba85179e30d4fc2&sni=sg2-8sb.6121999.dpdns.org&type=tcp#[1766][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12436][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?encryption=none&security=tls&sni=aka.ms&fp=chrome&alpn=h2&vcn=specialforces.asia&type=tcp&headerType=none#[10475][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://0dedd47d-47b9-4ed1-9c9f-cbeecad57a68@43.163.112.174:443?security=reality&amp;encryption=none&amp;pbk=mXQudYHNu0pebcdk1_qn-UgcmwhjaV7y9UrYu3HX7Rg&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.cloudflare.com&amp;sid=0123456789abcdef#[640][SG][0][VLESS][None][hopev2ray][2026-11-26][2026-12-25 03:41]
-
-vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&amp;type=ws&amp;security=tls&amp;sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&amp;fp=chrome&amp;host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&amp;path=%2F@Marisa_kristi#[10178][SG][0][VLESS][None][DeamNet_Proxy][2026-12-21][2026-12-25 03:41]
-
-vless://%40awlix_ir@213.163.207.91:443?type=tcp&amp;encryption=none&amp;path=%2F&amp;headerType=http&amp;security=none#[1][SG][0][VLESS][None][Awlix_ir][2026-09-09][2026-12-25 03:41]
-
-vless://67952583-8572-42e1-943d-0602794f885b@103.106.229.177:21001?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&fp=chrome&type=tcp&sni=www.cloudflare.com&sid=a51c3ccb2320024a#[5984][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://efd11a89-7506-44ce-95b6-6654859f155b@172.237.88.103:443?security=reality&amp;encryption=none&amp;pbk=EeLAX-BAjzSdRes-zpUFzVOYsBedmP8lUOHhXXJFXyI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=zoom.us&amp;sid=5a42dbd7e26a0415#[12262][SG][0][VLESS][None][Outline_Vpn][2026-11-01][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[4816][SG][0][VLESS][None][flyv2ray][2026-12-03][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=/ss&security=tls&encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&insecure=0&host=botw.ircloud.space&fp=chrome&type=ws&allowInsecure=0&sni=bsay.de#[12432][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.68:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#[4808][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#[6803][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11784][SG][0][VLESS][None][free1_vpn][2026-12-17][2026-12-25 03:41]
-
-vless://71ad99e4-04a6-40fa-a935-bf64a0911da7@assets.media.static.cloud.cdn.sync.node.sg1.singapore.region01.network.resources.files.content.server.accesspoint.main.moaidownloader.info:5070?encryption=none&amp;flow=xtls-rprx-vision&amp;security=reality&amp;sni=refersion.com&amp;fp=chrome&amp;pbk=xY35YNLF8ZcwuN-lL4Sku3yDB0M-vu1QX6i20MsrTmI&amp;spx=%2F&amp;allowInsecure=1&amp;type=tcp&amp;headerType=none#[6289][SG][0][VLESS][None][v2rayngvp][2025-07-08][2026-12-25 03:41]
-
-vless://7d4a8e01-a063-4745-a791-e24233a14a5d@sg.075661.xyz:47776?security=reality&encryption=none&pbk=-8GJDHMZABoH7QVKF0nCGx8_C8skEX7px9EHgnjn8wM&host=/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=yahoo.com&sid=d819a4be9016#[6701][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;host=%2F%3FTelegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[4814][SG][0][VLESS][None][flyv2ray][2026-12-03][2026-12-25 03:41]
-
-vless://ced310d4-b55a-484a-a048-7d5151347c55@specialforces.asia:443?encryption=none&security=tls&sni=m.zoom.us&fp=chrome&alpn=h2&vcn=specialforces.asia&type=tcp&headerType=none#[10476][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?security=reality&amp;encryption=none&amp;pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&amp;headerType=none&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=gateway.icloud.com&amp;sid=b2efed6d157e7bb0#[10258][SG][0][VLESS][None][v2rayNG_Matsuri][2026-12-15][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.68:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#[4809][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://c6395e12-45a4-48db-9169-16264f6da764@142.91.101.39:627?encryption=none&type=ws&security=tls&sni=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&fp=chrome&host=9-7u3b6e.wzkija0v0du4yhk6jfyfafml3nh22kne.workers.dev&path=/@VPsave#[10179][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&amp;encryption=none&amp;pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=cloudflare.com&amp;sid=d4b7e8c1a9f2b3e5#[4812][SG][0][VLESS][None][rxv2ray][2026-12-21][2026-12-25 03:41]
-
-vless://Telegram-Parsashonam-2@27.50.48.49:443?mode=auto&amp;path=%2Fp4r34m&amp;security=tls&amp;alpn=h2%2Chttp%2F1.1&amp;encryption=none&amp;insecure=1&amp;host=p4r34m.hendevaneh.sbs&amp;fp=chrome&amp;type=xhttp&amp;allowInsecure=1&amp;sni=p4r34m.hendevaneh.sbs#[8350][SG][0][VLESS][None][Parsashonam][2026-05-28][2026-12-25 03:41]
-
-vless://9206ae06-88ee-49b1-a558-531ade80fcaa@178.128.112.70:443?flow=xtls-rprx-vision&spx=/&pbk=-O8QFkqeMAc6TzQp6eY1s38my_8jhBd7HDHxNki6QlY&encryption=none&headerType=none&type=tcp&sni=www.amazon.com&fp=chrome&sid=7f7f&security=reality#[7556][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.68:52014?type=tcp&security=reality&flow=xtls-rprx-vision&sni=cloudflare.com&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#[4810][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@149.88.106.72:52014?security=reality&encryption=none&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=cloudflare.com&sid=d4b7e8c1a9f2b3e5#[4817][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#[6801][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@178.83.114.52:52014?flow=xtls-rprx-vision&fp=chrome&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&security=reality&sid=d4b7e8c1a9f2b3e5&sni=cloudflare.com&type=tcp#[4987][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://f40009f7-6cd8-41a7-86cd-d7f59509c05e@bsay.de:443?path=%2Fss&amp;security=tls&amp;encryption=mlkem768x25519plus.native.0rtt.NIwKhRNMfYego7EKy162SnQMyl-fqOPGeowVAxQKhF4&amp;insecure=0&amp;host=botw.ircloud.space&amp;fp=chrome&amp;type=ws&amp;allowInsecure=0&amp;sni=bsay.de#[12427][SG][0][VLESS][None][free1_vpn][2026-12-20][2026-12-25 03:41]
-
-vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&amp;encryption=none&amp;headerType=none&amp;type=tcp#[6800][SG][0][VLESS][None][hopev2ray][2026-09-13][2026-12-25 03:41]
-
-vless://999ccd5a-7f5d-4cd2-8686-176bb0dc507b@163.128.98.245:443?security=reality&amp;encryption=none&amp;pbk=ttU-Vneu-8G5Msy0QXGSfzwRILjC-bdAKAzkqZQjZVM&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=f85930b7b7fd1b57#[7913][SG][0][VLESS][None][VmessProtocol][2026-12-16][2026-12-25 03:41]
-
-vless://29b81e1a-1989-4778-b0cb-a7223730f59d@5.223.74.174:2053?security=reality&amp;encryption=none&amp;pbk=pIkxGlcFFawk7e0T-2VcdFXOc9LsjoBhl47vl8EuRgg&amp;headerType=none&amp;fp=chrome&amp;spx=%2F&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=5.223.74.174&amp;sid=36151c48e28cfb65#[1641][SG][0][VLESS][None][daredevill_404][2026-09-27][2026-12-25 03:41]
-
-vless://e75a9a41-8a5b-4856-b374-cba1b4e31c38@203.27.106.51:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ea6ODQW7vOyKr7Xz9fp1hkHIQr-IiR1Id97kocOE4js&sid=61c7ad85793e9bb4&type=tcp&headerType=none#[11837][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://7f549a50-4655-46b6-962d-183cfc532fc9@134.122.154.210:443?security=none&encryption=none&headerType=none&type=tcp#[6802][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://66d4ea4d-e5dd-4c5f-aae3-ff6af5180656@cnam2.avngshop.ir:443?mode=auto&path=/assets/cdn/b8Rt5nWe1Zh6/stream&security=tls&alpn=h3,h2&encryption=mlkem768x25519plus.random.0rtt.LZtVxZRxUiEPkbQ5tXJTVUYUABQka-CWjjusyxohnPJTbuscsIQ9IVcpW6IDnvGi5YUa6Hwabydb1zSkK0O8WHGoBhOnJ8oA-CsB3OVztTEb8vOniGB2VjUVcJTK34mlIjQUUhARwlRH8xYP8vqNQ3TL53unFPhqQWSOIoG08nyZS9YKdaEkLAR2ipRohqogpGc9QfTM3QtQM2GePaKDo1EGxJJqMERK-1HPxYR23TxIMgskkfZO1-TGWoEP90fJS0COZ_Owo9i0nmJtdJB62lKbAdg-kaIn_2KLzbg5-hIGaSg6SAKlVYRmfCcbPQZFJGCzj5Ee20a7hmO6TvwgSFour5lU8nJKxfeOI9OTc2yxRHwDPrBEHaJPi1ZeUra9ucKU3Qi6uQqSpkqoxdWIphln1RNmaIeX3xSfhZyvWLVFCXXEeBsNeqEl2now-koCJeGTrWYdVnUhfQXDBhISyhoU1MCZBVQMsdk16WleeDynZWgZQ0gx2Jk2ADHM1jK_cQK-dndqdzsCIrcWI3EOD-ymBsoxNSrJ9AFK7nxqqKoUAjOVyQMlJ4x3yzR6B-QjHapbM6Y8KuuuaLvPBAuR6lxj7Ooj6aVqfgGXiWKyYSMmoqEb9UFOeVq0IfBCe5gh2_S2XxCMZvlojTertLqO0KMX8_wxonwf3Lpbp1A87eoTWzJVjJlV_CZ4YKdl8LRiUcZY23RGHFgjsiCBiNSp_8KhNDhNuAmCxHa5aiYpiTCzNZonLFJf-AMM1QMfZVGbcfcAkNwBdwhBlnerltOcesWHlVdnPDK3AtpVxlGs-8hT_NhAIeB49Wii7AiFrKBKNAis1jbCwKC5maJequN8DtUqBUBmhls1uYmkJse8nRgmhLaYSnqoj6hShlUR0lskK3TErMs7_FSUWNPOodei5cotNkFt-zmEHbKNbKJ_LNQ3sgxChQVNNBO-97JmduNaWwyFGEcpwDIot1iPhDYMIyQaCLSZ_eRZNUK75sORNcI5aKFIcXXONhCVh7df3ZVJbXHAY6Z0B6uV5FjFquceSGycyoVdknAsCbp5bGSz5UBVd2SUmaZ0OpcrXXRe4xA6DKp-gOO1A6FK7OdA3zgGsVVsc_QPp6JPWvF0UhO8X0AhKAh-CoG5lmxa3lIPIZVWMyNABZM-FIareAU19kh9nmtlieFcY_ABgTuHeiE8g9uXGbBJ4uekE8kb95WJVyFVISc2bpObc-w9TeisJgwHtQQYVCFdVqFUKcXDEDkyRTxD5fCAsrJ1AIQRDHJ9KRCC3_Ed2uk7CAGezHIClLcH0Wcazzl5kMRQ0onPVSxtMrqLuhZD8ZYdRnJTmFYVMcUc6IpQK4wfGtOO45EwPGZQOOMIAJ2JKRIJW-VODjdlthYKGIN-REGdvFunPEnL-CMD0RC7hZKyFLxLSmhFB0Q6hzVosbtwPPQWcBHETaMgywJ7FbOUaXV3rVqoiSu_BVhEY6GTPmIesvYkILkWOMB7U8bAiliMomYr5OAPfYvPIuiC47iLi5wJxGCqT_JbMsksKJoDufbrgZaseArnOS2ttXczgvWVrYjMj7-wZfgxPXU&fm={"tcp":[{"type":"fragment","settings":{"packets":"1","lengths":["20-29"],"delays":["1-5"],"length":"20-29","delay":"1-5"}}],"udp":[{"type":"noise","settings":{"noise":[{"type":"str","packet":"10","delay":"1","randRange":"0-255"}]}}]}&extra={"scMaxEachPostBytes":"2000000","scMinPostsIntervalMs":"10","xPaddingBytes":"40-400","xPaddingObfsMode":true,"xPaddingKey":"stream","xPaddingPlacement":"queryInHeader","xPaddingMethod":"tokenish","uplinkHTTPMethod":"POST","xmux":{"cMaxReuseTimes":"16-64","maxConnections":"16","hMaxRequestTimes":"100-400","hMaxReusableSecs":"60-120"}}&insecure=0&fp=chrome&type=xhttp&allowInsecure=0&sni=decdn3.gymyoga.ir#[5963][SG][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-vless://e64815c8-fb92-47aa-874c-fe34fa750ae7@43.163.97.118:8443?security=reality&amp;encryption=none&amp;pbk=TjScdXaEGNH7Y3-NCilenjTq2anyOMS6DNELoBGQRjc&amp;host=%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=random&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.apple.com&amp;sid=0123456789abcdef#[11787][SG][0][VLESS][None][marambashi][2026-12-18][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#[754][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@43.169.19.179:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1109][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:45553?security=tls&sni=ch.01.naiun.bilibili.com#[190][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.99:45553?security=tls&sni=ch.01.naiun.bilibili.com#[219][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[775][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.92:41943?security=tls&sni=az.01.naiun.bilibili.com#[186][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:46424?security=tls&sni=de.01.naiun.bilibili.com#[179][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@168.144.109.68:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[1080][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:47909?security=tls&sni=is.01.naiun.bilibili.com#[212][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://0c6a3341e8d5ab17@103.172.116.196:3389?security=tls#[94][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.91:45619?security=tls&sni=fr.01.naiun.bilibili.com#[183][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.96:41943?security=tls&sni=az.01.naiun.bilibili.com#[204][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://FLpONjB2Lb@139.162.45.139:443?security=tls#[482][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#[753][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@13.250.31.132:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[1032][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.98:41943?security=tls&sni=az.01.naiun.bilibili.com#[214][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://38f169d6-d202-4b1b-8db8-e6eb1648f5cf@43.160.197.160:443?security=tls#[141][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#[750][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:48697?security=tls&sni=gh.01.naiun.bilibili.com#[199][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click#[751][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=tx-hy2&allowInsecure=1&type=tcp#[778][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:45619?security=tls&sni=fr.01.naiun.bilibili.com#[178][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://affae2e0-e84b-11ec-b09f-1239d0255272@trojan1.udpgw.com:443?security=tls#[819][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:47909?security=tls&sni=is.01.naiun.bilibili.com#[174][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?security=tls#[772][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.91:46424?security=tls&sni=de.01.naiun.bilibili.com#[184][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.95:47909?security=tls&sni=is.01.naiun.bilibili.com#[202][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.95:48697?security=tls&sni=gh.01.naiun.bilibili.com#[203][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://iyinglong@18.141.8.87:443?security=tls#[1327][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://08964210-e7b8-11ec-95aa-1239d0255272@w12.udpgw.com:443?security=tls#[5][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:48697?security=tls&sni=gh.01.naiun.bilibili.com#[175][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.99:46424?security=tls&sni=de.01.naiun.bilibili.com#[221][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&peer=faithful-lemming.otter826.click&security=tls#[752][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@168.144.96.147:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1081][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@66.42.51.60:8443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[1126][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@149.28.130.108:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=searchcreativejobsandshowcaseyourartistictalents.com#[11][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:41943?security=tls&sni=az.01.naiun.bilibili.com#[209][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:45619?security=tls&sni=fr.01.naiun.bilibili.com#[191][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:46424?security=tls&sni=de.01.naiun.bilibili.com#[197][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.91:47909?security=tls&sni=is.01.naiun.bilibili.com#[185][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.92:45619?security=tls&sni=fr.01.naiun.bilibili.com#[187][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.98:47909?security=tls&sni=is.01.naiun.bilibili.com#[217][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@168.144.108.174:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1079][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.91:41943?security=tls&sni=az.01.naiun.bilibili.com#[182][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@159.223.41.212:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1068][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:48697?security=tls&sni=gh.01.naiun.bilibili.com#[213][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@161.118.213.45:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[1071][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:45553?security=tls&sni=ch.01.naiun.bilibili.com#[210][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@139.59.224.185:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1038][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://IQ68037294@endless-kiwi.rooster465.autos:443?security=tls#[503][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://iyinglong@13.213.69.245:443?security=tls#[1325][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[776][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://IQ68037294@81.28.13.92:443?security=tls#[502][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.98:45619?security=tls&sni=fr.01.naiun.bilibili.com#[216][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#[755][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[773][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:45553?security=tls&sni=ch.01.naiun.bilibili.com#[195][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:45619?security=tls&sni=fr.01.naiun.bilibili.com#[196][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.92:46424?security=tls&sni=de.01.naiun.bilibili.com#[188][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:41943?security=tls&sni=az.01.naiun.bilibili.com#[189][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:48697?security=tls&sni=gh.01.naiun.bilibili.com#[181][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[777][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://6f0a9d0fa39d65fa@5.44.249.43:3389?security=tls#[283][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:45553?security=tls&sni=ch.01.naiun.bilibili.com#[177][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.99:41943?security=tls&sni=az.01.naiun.bilibili.com#[218][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:41943?security=tls&sni=az.01.naiun.bilibili.com#[170][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.99:45619?security=tls&sni=fr.01.naiun.bilibili.com#[220][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://cd39f62aed7b90f6@5.44.249.43:3389?security=tls#[947][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@45.128.222.55:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[1111][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:41943?security=tls&sni=az.01.naiun.bilibili.com#[194][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?security=tls&sni=15.235.197.4#[106][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:47909?security=tls&sni=is.01.naiun.bilibili.com#[180][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@168.138.189.17:28443?security=tls#[296][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.94:47909?security=tls&sni=is.01.naiun.bilibili.com#[198][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.95:46424?security=tls&sni=de.01.naiun.bilibili.com#[201][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:45553?security=tls&sni=ch.01.naiun.bilibili.com#[171][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=43.156.36.253&allowInsecure=1&type=tcp&fp=chrome#[774][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.96:45553?security=tls&sni=ch.01.naiun.bilibili.com#[205][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://mitivpn@27.50.48.49:443?path=/index.html/ed=mitivpn&security=tls&alpn=http/1.1&insecure=0&host=gamingdll.ir&fp=chrome&type=ws&allowInsecure=0&sni=gamingdll.ir#[1402][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://71086710-33eb-11ed-adce-1239d0255272@sg1-trojan.bonds.id:443?security=tls#[286][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:48697?security=tls&sni=gh.01.naiun.bilibili.com#[193][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.96:46424?security=tls&sni=de.01.naiun.bilibili.com#[206][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@45.77.241.64:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1118][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.90:41943?security=tls&sni=az.01.naiun.bilibili.com#[176][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.96:48697?security=tls&sni=gh.01.naiun.bilibili.com#[208][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@165.245.144.113:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1077][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@103.25.202.114:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1022][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://UX82473651@45.135.228.80:443?sni=faithful-lemming.otter826.click&type=tcp#[756][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://WvH8ooM9hom4KOOJHFJz1x5umE0aV4R0@43.156.36.253:443?sni=tx-hy2&allowInsecure=1&type=tcp#[779][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:46424?security=tls&sni=de.01.naiun.bilibili.com#[173][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://973ef350-f6a5-11ec-9274-1239d0255272@trojan2.udpgw.com:443?security=tls#[442][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://iyinglong@18.140.67.76:443?security=tls#[1326][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.96:47909?security=tls&sni=is.01.naiun.bilibili.com#[207][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@43.170.8.95:443?security=tls&sni=hhcm.hhxaf.cc.cd&type=ws&path=/&Host=hhcm.hhxaf.cc.cd#[1110][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.98:45553?security=tls&sni=ch.01.naiun.bilibili.com#[215][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.97:46424?security=tls&sni=de.01.naiun.bilibili.com#[211][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.93:47909?security=tls&sni=is.01.naiun.bilibili.com#[192][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.95:41943?security=tls&sni=az.01.naiun.bilibili.com#[200][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.99:47909?security=tls&sni=is.01.naiun.bilibili.com#[222][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://4f4d1167-ef14-4304-9bce-0740472503ef@188.253.12.15:45619?security=tls&sni=fr.01.naiun.bilibili.com#[172][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://16bcc187-a1a0-4b8a-8b69-627f38b7cc0d@15.235.197.4:80?security=tls&sni=getandroid.com#[107][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@139.162.62.195:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1037][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
-
-trojan://eeb6823c-b926-4ea2-866a-5542edd26e59@146.235.16.191:443?security=tls&sni=tjsp.hhxaf.cc.cd&type=ws&path=/&Host=tjsp.hhxaf.cc.cd#[1045][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-25][2026-12-25 03:41]
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@168.138.189.17:28443?security=tls#[208][SG][0][TROJAN][None][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
 
