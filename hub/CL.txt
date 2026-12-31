@@ -1,6 +1,36 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ%3D%3D@154.205.153.107:990#[6159][CL][0][SS][None][free4allVPN][2025-10-20][2026-12-28 03:42]
+ss://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&amp;encryption=none&amp;pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&amp;host=www.ubuntu.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.ubuntu.com&amp;sid=fc3c7dcee5b06c3b#[4303][CL][0][SS][None][marambashi][2026-12-30][2026-12-31 04:05]
 
-trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?security=tls&amp;insecure=0&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0#[48][CL][0][TROJAN][None][vpn_tehran][2026-11-03][2026-12-28 03:42]
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpBUmd2R1p5d0ErZ2FjZ0dWMjZCdm11MDUrd1ptUlcvaitBZFUrWjhCdDQ0PQ%3D%3D@154.205.153.107:990#[6178][CL][0][SS][None][free4allVPN][2025-10-20][2026-12-31 04:05]
+
+ss://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&amp;encryption=none&amp;pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&amp;host=www.ubuntu.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.ubuntu.com&amp;sid=fc3c7dcee5b06c3b#[4304][CL][0][SS][None][ConfigsHUB][2026-12-31][2026-12-31 04:05]
+
+vmess://eyJhZGQiOiAiMTcyLjY0LjE5NC45OCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiNDE3ZDI3ZmItY2I5My0zYmQ4LTliZjctNzFjZDkxMzE5ODIxIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9oZ2NlZm9tbiIsICJwb3J0IjogMjA5NSwgInBzIjogIlsxMjQyXVtDTF1bMF1bVk1FU1NdW05vbmVdW05vbmVdW1Vua25vd25dW1Vua25vd25dIiwgInRscyI6ICIiLCAidHlwZSI6ICJhdXRvIiwgInNlY3VyaXR5IjogImF1dG8iLCAic2tpcC1jZXJ0LXZlcmlmeSI6IHRydWUsICJzbmkiOiAiIn0=
+
+vmess://eyJhZGQiOiAiMTcyLjY0LjE5NS44MCIsICJhaWQiOiAwLCAiaG9zdCI6ICIiLCAiaWQiOiAiZjQ2N2Y0ZGEtMjIyNi00NDhkLWEzMGQtNDYzZWYxMDU0OGFjIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi8iLCAicG9ydCI6IDgwODAsICJwcyI6ICJbMTI0M11bQ0xdWzBdW1ZNRVNTXVtOb25lXVtOb25lXVtVbmtub3duXVtVbmtub3duXSIsICJ0bHMiOiAiIiwgInR5cGUiOiAiYXV0byIsICJzZWN1cml0eSI6ICJhdXRvIiwgInNraXAtY2VydC12ZXJpZnkiOiB0cnVlLCAic25pIjogIiJ9
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7023][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7020][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7025][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&amp;encryption=none&amp;pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&amp;host=www.ubuntu.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.ubuntu.com&amp;sid=fc3c7dcee5b06c3b#[7027][CL][0][VLESS][None][ConfigsHUB][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7022][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&amp;encryption=none&amp;pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&amp;host=www.ubuntu.com%2F%3FTELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;flow=xtls-rprx-vision&amp;sni=www.ubuntu.com&amp;sid=fc3c7dcee5b06c3b#[7026][CL][0][VLESS][None][marambashi][2026-12-30][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?security=reality&encryption=none&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&host=www.ubuntu.com/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=fc3c7dcee5b06c3b#[7028][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7021][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7018][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7024][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+vless://8380a294-f800-4fa1-aa02-fdaaf1e60316@130.94.104.132:443?flow=xtls-rprx-vision&fp=chrome&headerType=none&host=www.ubuntu.com&path=/&pbk=H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s&security=reality&sid=fc3c7dcee5b06c3b&sni=www.ubuntu.com&type=tcp#[7019][CL][0][VLESS][None][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+
+trojan://0ab6c98dae3b48e8b9c4a776b6c9c19a@64.176.7.205:443?security=tls&amp;insecure=0&amp;headerType=none&amp;fp=chrome&amp;type=tcp&amp;allowInsecure=0#[50][CL][0][TROJAN][None][vpn_tehran][2026-11-03][2026-12-31 04:05]
 

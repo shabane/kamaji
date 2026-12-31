@@ -1,16 +1,6 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vmess://eyJ2IjogIjIiLCAicHMiOiAiWzIwXVtLUl1bNTU2XVtWTUVTU11bR0ggQWN0aW9uXVt2MnJheW5ndnBuXVsyMDI2LTEyLTI2XVsyMDI2LTEyLTI4IDAzOjQyXSIsICJhZGQiOiAiMTMyLjE0NS44MC4yMzAiLCAicG9ydCI6ICI4MCIsICJpZCI6ICI1MTU1ODYwZS1kMDdkLTQ2YzMtOTEyOC0zYWZiZDg0NjI2YzciLCAiYWlkIjogIjAiLCAic2N5IjogImF1dG8iLCAibmV0IjogIndzIiwgInR5cGUiOiAiIiwgImhvc3QiOiAiMTMyLjE0NS44MC4yMzAiLCAicGF0aCI6ICIvY2N0djEzLm0zdTgiLCAidGxzIjogIiIsICJzbmkiOiAiIiwgImFscG4iOiAiIiwgImZwIjogIiIsICJpbnNlY3VyZSI6ICIiLCAicGNzIjogIiIsICJ2Y24iOiAiIiwgImVjaCI6ICIiLCAicHF2IjogIiJ9
+vmess://eyJhZGQiOiAiMTMyLjE0NS44MC4yMzAiLCAiYWlkIjogIjAiLCAiYWxwbiI6ICIiLCAiZnAiOiAiIiwgImhvc3QiOiAia3IwMi5hMGEueHl6IiwgImlkIjogIjUxNTU4NjBlLWQwN2QtNDZjMy05MTI4LTNhZmJkODQ2MjZjNyIsICJpbnNlY3VyZSI6ICIwIiwgIm5ldCI6ICJ3cyIsICJwYXRoIjogIi9jY3R2MTMubTN1OCIsICJwY3MiOiAiIiwgInBvcnQiOiAiODAiLCAicHMiOiAiWzM3XVtLUl1bNDAxXVtWTUVTU11bR0ggQWN0aW9uXVt2MnJheU5HX01hdHN1cmldWzIwMjYtMTItMzBdWzIwMjYtMTItMzEgMDQ6MDVdIiwgInNjeSI6ICJhdXRvIiwgInNuaSI6ICIiLCAidGxzIjogIiIsICJ0eXBlIjogImF1dG8iLCAidiI6ICIyIiwgInZjbiI6ICIifQ==
 
-vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?security=reality&encryption=none&pbk=DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=3c4041d3#[152][KR][1153][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
-
-vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443?security=reality&encryption=none&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=48a23b8e56c6a285#[559][KR][2269][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
-
-vless://a816c16c-e49c-4504-b57c-8b984ba79c65@203.227.191.97:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.apple.com&fp=chrome&security=reality&pbk=Q_N-kqitydYrE6X3Z4luYHH2YFpE1aIK8sd9hcOP03w&sid=48a23b8e56c6a285#[558][KR][2164][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
-
-vless://7e2f2c84-98dc-46a5-a641-83bd90625bd2@89.19.49.175:443?security=reality&encryption=none&pbk=LXK0Tpr1hvjmn46-5LmXg3S_vcpmAZPmoi19jQK_7DE&host=/?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=f0b83ca39040cf62#[498][KR][701][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
-
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#[2][KR][585][TROJAN][GH Action][ext_raw.githubusercontent.com][2026-12-28][2026-12-28 03:42]
-
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&amp;sni=43.200.1.210#[1][KR][605][TROJAN][GH Action][ConfigsHUB][2026-12-28][2026-12-28 03:42]
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@64.176.226.66:52014?type=tcp&security=reality&sni=cloudflare.com&fp=chrome&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5#[314][KR][407][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
 
