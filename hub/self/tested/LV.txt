@@ -1,8 +1,10 @@
 vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1080?encryption=none&security=none&type=tcp#[ID][COUNTRY][REAL DELAY][TYPE][TEST TYPE][CHANNEL][POST DATE][SCRAPE DATE]
 
-vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?flow=xtls-rprx-vision&encryption=none&security=reality&sni=www.ubuntu.com&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&sid=0487227ce0c90d69&type=tcp&headerType=none#[374][LV][641][VLESS][GH Action][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?security=reality&encryption=none&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=0487227ce0c90d69#[281][LV][531][VLESS][GH Action][ext_raw.githubusercontent.com][2027-01-01][2027-01-01 04:23]
 
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#[5][LV][728][TROJAN][GH Action][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+vless://703403ba-a2e8-48b4-9bb2-1afaa39694a6@195.123.208.230:443?security=reality&encryption=none&pbk=AeXSoF7BJ5RmBfZ7VMvR1RbjFMDTR4cflSTTEiis5WM&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.ubuntu.com&sid=0487227ce0c90d69#[282][LV][518][VLESS][GH Action][ext_raw.githubusercontent.com][2027-01-01][2027-01-01 04:23]
 
-trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#[6][LV][708][TROJAN][GH Action][ext_raw.githubusercontent.com][2026-12-31][2026-12-31 04:05]
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@lv.bloody-vpn.fun:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#[2][LV][578][TROJAN][GH Action][ext_raw.githubusercontent.com][2027-01-01][2027-01-01 04:23]
+
+trojan://YDMXZS3EHN7wJLMC_ZKF6URu9gBpNMbm@31.58.46.233:443?type=grpc&security=tls&serviceName=reserve&sni=lv.bloody-vpn.fun&fp=chrome&alpn=h2#[1][LV][561][TROJAN][GH Action][ext_raw.githubusercontent.com][2027-01-01][2027-01-01 04:23]
 
